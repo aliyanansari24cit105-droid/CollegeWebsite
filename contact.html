@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - GCT Bhakkar</title>
+  <link rel="stylesheet" href="CSS/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="CSS/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="navbar navbar-expand-lg navbar-dark shadow-sm fixed-top">
+    <div class="container-fluid px-4">
+      <!-- Logo + Title -->
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="images/logo.png" alt="Logo" class="rounded-circle me-2" style="width:65px; height:65px;">
+        <div>
+          <h3 class="fw-bold mb-0">GCT Bhakkar</h3>
+          <small class="text-white-50 d-none d-md-block">Government College of Technology</small>
+        </div>
+      </a>
+      
+      <!-- Navbar Toggler -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      
+      <!-- Navbar Links -->
+      <div class="collapse navbar-collapse justify-content-center" id="mainNavbar">
+        <ul class="navbar-nav mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link px-3" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link px-3" href="about.html">About</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link px-3 dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+              Programs
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="courses.html#diploma">Diploma Programs</a></li>
+              <li><a class="dropdown-item" href="courses.html#short-courses">Short Courses</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="admission.html">Admission Process</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link px-3" href="facilities.html">Facilities</a></li>
+          <li class="nav-item"><a class="nav-link px-3" href="events.html">Events</a></li>
+          <li class="nav-item"><a class="nav-link px-3 active" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      
+      <!-- Call to Action + Search -->
+      <div class="d-flex align-items-center">
+        <a href="admission.html" class="btn btn-warning fw-bold me-3 d-none d-md-inline">
+          Apply Now <i class="bi bi-arrow-right ms-1"></i>
+        </a>
+        
+        <!-- Search -->
+        <div class="search-box position-relative">
+          <button id="searchToggle" class="btn text-white fs-4">
+            <i class="bi bi-search"></i>
+          </button>
+          <div class="search-input position-absolute end-0">
+            <input type="text" class="form-control" placeholder="Search...">
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Hero -->
+  <section class="page-hero contact-hero">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-8 mx-auto text-center">
+          <h1 class="display-4 fw-bold mb-4 animate__animated animate__fadeInDown">
+            Contact <span class="text-warning">Us</span>
+          </h1>
+          <p class="lead mb-0 animate__animated animate__fadeInUp animate__delay-1s">
+            Get in touch with GCT Bhakkar. We're here to help you!
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Breadcrumb -->
+  <nav aria-label="breadcrumb" class="breadcrumb-nav">
+    <div class="container">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="index.html"><i class="bi bi-house me-1"></i>Home</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Contact</li>
+      </ol>
+    </div>
+  </nav>
+
+  <!-- Contact Section -->
+  <section class="contact-section py-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-8 mx-auto text-center mb-5">
+          <h2 class="section-title">Get In <span class="text-warning">Touch</span></h2>
+          <p class="section-subtitle">Reach out to us for admissions, inquiries, or any assistance</p>
+        </div>
+      </div>
+      
+      <div class="row g-5">
+        <!-- Contact Info -->
+        <div class="col-lg-5">
+          <div class="contact-info-card">
+            <h3 class="mb-4">Contact Information</h3>
+            <p class="mb-4">We're always ready to assist you with admissions, course information, or any other queries.</p>
+            
+            <div class="contact-details">
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="bi bi-geo-alt"></i>
+                </div>
+                <div class="contact-content">
+                  <h5>Our Address</h5>
+                  <p>Near DHQ Hospital, Bhakkar, Punjab, Pakistan</p>
+                </div>
+              </div>
+              
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="bi bi-telephone"></i>
+                </div>
+                <div class="contact-content">
+                  <h5>Phone Numbers</h5>
+                  <p>0458-11122233</p>
+                  <p>0300-1234567 (Admissions)</p>
+                </div>
+              </div>
+              
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="bi bi-envelope"></i>
+                </div>
+                <div class="contact-content">
+                  <h5>Email Address</h5>
+                  <p>gctbhakkar11@gmail.com</p>
+                  <p>admissions@gctbhakkar.edu.pk</p>
+                </div>
+              </div>
+              
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="bi bi-clock"></i>
+                </div>
+                <div class="contact-content">
+                  <h5>Office Hours</h5>
+                  <p>Monday - Saturday: 8:00 AM - 3:00 PM</p>
+                  <p>Friday: 8:00 AM - 12:00 PM</p>
+                </div>
+              </div>
+            </div>
+            
+            <div class="emergency-contact mt-4 p-4 rounded bg-light">
+              <h5><i class="bi bi-exclamation-triangle text-warning me-2"></i>Emergency Contact</h5>
+              <p class="mb-0">For urgent matters after office hours: <strong>0300-7654321</strong></p>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Contact Form -->
+        <div class="col-lg-7">
+          <div class="contact-form-card">
+            <h3 class="mb-4">Send us a Message</h3>
+            <p class="mb-4">Fill out the form below and we'll get back to you as soon as possible.</p>
+            
+            <form id="contactForm" class="contact-form">
+              <div class="row">
+                <div class="col-md-6 mb-3">
+                  <label for="name" class="form-label">Full Name *</label>
+                  <div class="input-group">
+                    <span class="input-group-text"><i class="bi bi-person"></i></span>
+                    <input type="text" class="form-control" id="name" placeholder="Enter your full name" required>
+                  </div>
+                </div>
+                
+                <div class="col-md-6 mb-3">
+                  <label for="email" class="form-label">Email Address *</label>
+                  <div class="input-group">
+                    <span class="input-group-text"><i class="bi bi-envelope"></i></span>
+                    <input type="email" class="form-control" id="email" placeholder="Enter your email" required>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="row">
+                <div class="col-md-6 mb-3">
+                  <label for="phone" class="form-label">Phone Number *</label>
+                  <div class="input-group">
+                    <span class="input-group-text"><i class="bi bi-phone"></i></span>
+                    <input type="tel" class="form-control" id="phone" placeholder="Enter your phone number" required>
+                  </div>
+                </div>
+                
+                <div class="col-md-6 mb-3">
+                  <label for="subject" class="form-label">Subject *</label>
+                  <div class="input-group">
+                    <span class="input-group-text"><i class="bi bi-card-text"></i></span>
+                    <input type="text" class="form-control" id="subject" placeholder="Enter subject" required>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="mb-3">
+                <label for="inquiryType" class="form-label">Inquiry Type</label>
+                <select class="form-select" id="inquiryType">
+                  <option value="">Select inquiry type</option>
+                  <option value="admission">Admission Inquiry</option>
+                  <option value="courses">Course Information</option>
+                  <option value="facilities">Facilities Tour</option>
+                  <option value="feedback">Feedback/Suggestion</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+              
+              <div class="mb-3">
+                <label for="message" class="form-label">Message *</label>
+                <div class="input-group">
+                  <span class="input-group-text align-items-start"><i class="bi bi-chat-left-text"></i></span>
+                  <textarea class="form-control" id="message" rows="5" placeholder="Enter your message here..." required></textarea>
+                </div>
+              </div>
+              
+              <div class="mb-3 form-check">
+                <input type="checkbox" class="form-check-input" id="newsletter" checked>
+                <label class="form-check-label" for="newsletter">
+                  Subscribe to our newsletter for updates on courses and events
+                </label>
+              </div>
+              
+              <button type="submit" class="btn btn-primary btn-lg w-100">
+                <i class="bi bi-send me-2"></i>Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Departments Contacts -->
+  <section class="departments-contact py-5 bg-light">
+    <div class="container">
+      <div class="row">
+        <div class="col-12 text-center mb-5">
+          <h2 class="section-title">Department <span class="text-warning">Contacts</span></h2>
+          <p class="section-subtitle">Contact specific departments for program-related inquiries</p>
+        </div>
+      </div>
+      
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="department-card">
+            <div class="department-icon">
+              <i class="bi bi-laptop"></i>
+            </div>
+            <h4>Computer Information Technology</h4>
+            <p class="department-email">cit@gctbhakkar.edu.pk</p>
+            <p class="department-incharge"><strong>Incharge:</strong> Mr. Muhammad Ali</p>
+            <a href="mailto:cit@gctbhakkar.edu.pk" class="btn btn-outline-primary btn-sm">Email Department</a>
+          </div>
+        </div>
+        
+        <div class="col-md-6 col-lg-4">
+          <div class="department-card">
+            <div class="department-icon">
+              <i class="bi bi-gear"></i>
+            </div>
+            <h4>Mechanical Technology</h4>
+            <p class="department-email">mt@gctbhakkar.edu.pk</p>
+            <p class="department-incharge"><strong>Incharge:</strong> Mr. Ahmed Raza</p>
+            <a href="mailto:mt@gctbhakkar.edu.pk" class="btn btn-outline-primary btn-sm">Email Department</a>
+          </div>
+        </div>
+        
+        <div class="col-md-6 col-lg-4">
+          <div class="department-card">
+            <div class="department-icon">
+              <i class="bi bi-lightning-charge"></i>
+            </div>
+            <h4>Electrical Technology</h4>
+            <p class="department-email">et@gctbhakkar.edu.pk</p>
+            <p class="department-incharge"><strong>Incharge:</strong> Mr. Usman Khan</p>
+            <a href="mailto:et@gctbhakkar.edu.pk" class="btn btn-outline-primary btn-sm">Email Department</a>
+          </div>
+        </div>
+        
+        <div class="col-md-6 col-lg-4">
+          <div class="department-card">
+            <div class="department-icon">
+              <i class="bi bi-building"></i>
+            </div>
+            <h4>Civil Technology</h4>
+            <p class="department-email">ct@gctbhakkar.edu.pk</p>
+            <p class="department-incharge"><strong>Incharge:</strong> Mr. Hassan Shah</p>
+            <a href="mailto:ct@gctbhakkar.edu.pk" class="btn btn-outline-primary btn-sm">Email Department</a>
+          </div>
+        </div>
+        
+        <div class="col-md-6 col-lg-4">
+          <div class="department-card">
+            <div class="department-icon">
+              <i class="bi bi-cpu"></i>
+            </div>
+            <h4>Electronics Technology</h4>
+            <p class="department-email">electronics@gctbhakkar.edu.pk</p>
+            <p class="department-incharge"><strong>Incharge:</strong> Mr. Bilal Ahmed</p>
+            <a href="mailto:electronics@gctbhakkar.edu.pk" class="btn btn-outline-primary btn-sm">Email Department</a>
+          </div>
+        </div>
+        
+        <div class="col-md-6 col-lg-4">
+          <div class="department-card">
+            <div class="department-icon">
+              <i class="bi bi-briefcase"></i>
+            </div>
+            <h4>Admission Office</h4>
+            <p class="department-email">admissions@gctbhakkar.edu.pk</p>
+            <p class="department-incharge"><strong>Incharge:</strong> Mr. Farhan Ali</p>
+            <a href="mailto:admissions@gctbhakkar.edu.pk" class="btn btn-outline-primary btn-sm">Email Admissions</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Visit Campus -->
+  <section class="visit-campus py-5">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6">
+          <div class="visit-content">
+            <h2 class="section-title-left">Visit Our <span class="text-warning">Campus</span></h2>
+            <div class="section-divider-left"></div>
+            <p class="lead mb-4">
+              Schedule a campus tour to explore our facilities, meet our faculty, and experience the GCT Bhakkar environment firsthand.
+            </p>
+            
+            <div class="visit-features mb-4">
+              <div class="feature-item">
+                <i class="bi bi-check-circle-fill text-warning"></i>
+                <span>Guided campus tour</span>
+              </div>
+              <div class="feature-item">
+                <i class="bi bi-check-circle-fill text-warning"></i>
+                <span>Meet with department heads</span>
+              </div>
+              <div class="feature-item">
+                <i class="bi bi-check-circle-fill text-warning"></i>
+                <span>See facilities in action</span>
+              </div>
+              <div class="feature-item">
+                <i class="bi bi-check-circle-fill text-warning"></i>
+                <span>Admission counseling</span>
+              </div>
+            </div>
+            
+            <div class="visit-instructions">
+              <h5>Before Your Visit:</h5>
+              <ul>
+                <li>Schedule appointment at least 24 hours in advance</li>
+                <li>Bring valid ID proof</li>
+                <li>Carry any relevant academic documents</li>
+                <li>Plan for 1-2 hours for complete tour</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-lg-6">
+          <div class="campus-visit-card">
+            <h4 class="mb-4">Schedule a Campus Tour</h4>
+            <form id="tourForm" class="tour-form">
+              <div class="mb-3">
+                <label for="tourName" class="form-label">Name *</label>
+                <input type="text" class="form-control" id="tourName" required>
+              </div>
+              
+              <div class="mb-3">
+                <label for="tourPhone" class="form-label">Phone *</label>
+                <input type="tel" class="form-control" id="tourPhone" required>
+              </div>
+              
+              <div class="mb-3">
+                <label for="tourDate" class="form-label">Preferred Date *</label>
+                <input type="date" class="form-control" id="tourDate" required>
+              </div>
+              
+              <div class="mb-3">
+                <label for="tourTime" class="form-label">Preferred Time *</label>
+                <select class="form-select" id="tourTime" required>
+                  <option value="">Select time</option>
+                  <option value="9am">9:00 AM</option>
+                  <option value="10am">10:00 AM</option>
+                  <option value="11am">11:00 AM</option>
+                  <option value="12pm">12:00 PM</option>
+                  <option value="1pm">1:00 PM</option>
+                  <option value="2pm">2:00 PM</option>
+                </select>
+              </div>
+              
+              <div class="mb-3">
+                <label for="tourGroup" class="form-label">Number of Visitors</label>
+                <input type="number" class="form-control" id="tourGroup" min="1" max="10" value="1">
+              </div>
+              
+              <button type="submit" class="btn btn-primary w-100">Schedule Tour</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Map Section -->
+  <section class="map-section py-0">
+    <div class="container-fluid p-0">
+      <div class="map-container">
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3401.234567890123!2d71.12345678901234!3d31.234567890123456!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzHCsDE0JzA0LjQiTiA3McKwMDcnMjguNyJF!5e0!3m2!1sen!2s!4v1234567890123!5m2!1sen!2s" 
+          width="100%" 
+          height="450" 
+          style="border:0;" 
+          allowfullscreen="" 
+          loading="lazy" 
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+        
+        <div class="map-overlay">
+          <div class="map-info">
+            <h5><i class="bi bi-geo-alt text-warning me-2"></i>Our Location</h5>
+            <p>Near DHQ Hospital, Bhakkar, Punjab</p>
+            <div class="directions-buttons">
+              <a href="https://maps.google.com/?q=Near+DHQ+Hospital+Bhakkar" target="_blank" class="btn btn-sm btn-warning">
+                <i class="bi bi-compass me-1"></i>Get Directions
+              </a>
+              <a href="#" class="btn btn-sm btn-outline-light">
+                <i class="bi bi-download me-1"></i>Download Map
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="faq-section py-5 bg-light">
+    <div class="container">
+      <div class="row">
+        <div class="col-12 text-center mb-5">
+          <h2 class="section-title">Frequently Asked <span class="text-warning">Questions</span></h2>
+          <p class="section-subtitle">Find quick answers to common questions</p>
+        </div>
+      </div>
+      
+      <div class="row">
+        <div class="col-lg-10 mx-auto">
+          <div class="accordion" id="faqAccordion">
+            <!-- FAQ 1 -->
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                  What are the admission requirements for diploma programs?
+                </button>
+              </h2>
+              <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  Admission requires Matriculation with Science subjects, minimum 50% marks, age between 14-22 years, and domicile of Punjab province. Original documents are required at the time of admission.
+                </div>
+              </div>
+            </div>
+            
+            <!-- FAQ 2 -->
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                  What are the office hours for admissions inquiries?
+                </button>
+              </h2>
+              <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  Our admission office is open Monday to Saturday from 8:00 AM to 3:00 PM. On Fridays, we're open from 8:00 AM to 12:00 PM. You can visit in person, call, or email for admissions-related queries.
+                </div>
+              </div>
+            </div>
+            
+            <!-- FAQ 3 -->
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                  How can I schedule a campus tour?
+                </button>
+              </h2>
+              <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  You can schedule a campus tour by filling out the tour request form on this page, calling our office, or emailing us. Tours are available on weekdays during office hours and typically last 1-2 hours.
+                </div>
+              </div>
+            </div>
+            
+            <!-- FAQ 4 -->
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                  What documents do I need for admission?
+                </button>
+              </h2>
+              <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  Required documents include: Matriculation certificate and marksheet, domicile certificate, CNIC/B-Form, 8 passport-sized photographs, character certificate, and any other relevant certificates.
+                </div>
+              </div>
+            </div>
+            
+            <!-- FAQ 5 -->
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">
+                  How long does it take to get a response to my inquiry?
+                </button>
+              </h2>
+              <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  We strive to respond to all inquiries within 24-48 hours during weekdays. For urgent matters, please call our emergency contact number provided on this page.
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="text-center mt-5">
+            <p class="mb-3">Still have questions?</p>
+            <a href="#contactForm" class="btn btn-primary">Ask Your Question</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-white pt-5 pb-3">
+    <div class="container">
+      <div class="row gy-4">
+        <!-- College Info -->
+        <div class="col-md-6 col-lg-3">
+          <h4 class="fw-bold text-warning mb-3">GCT Bhakkar</h4>
+          <p>Shaping bright minds for a brighter tomorrow.</p>
+          <p><i class="bi bi-telephone me-2"></i><span class="text-light">0458-11122233</span></p>
+          <p><i class="bi bi-envelope me-2"></i><a href="mailto:gctbhakkar11@gmail.com" class="text-light text-decoration-none">gctbhakkar11@gmail.com</a></p>
+          <p><i class="bi bi-geo-alt me-2"></i>Near DHQ Hospital, Bhakkar</p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="col-md-6 col-lg-3">
+          <h4 class="fw-bold text-warning mb-3">Contact Options</h4>
+          <nav class="nav flex-column">
+            <a href="mailto:gctbhakkar11@gmail.com" class="nav-link text-white-50 ps-0 pb-1">Email Us</a>
+            <a href="tel:045811122233" class="nav-link text-white-50 ps-0 pb-1">Call Us</a>
+            <a href="#visit-campus" class="nav-link text-white-50 ps-0 pb-1">Visit Campus</a>
+            <a href="#faq" class="nav-link text-white-50 ps-0 pb-1">FAQs</a>
+            <a href="#contactForm" class="nav-link text-white-50 ps-0 pb-1">Contact Form</a>
+          </nav>
+        </div>
+
+        <!-- Departments -->
+        <div class="col-md-6 col-lg-3">
+          <h4 class="fw-bold text-warning mb-3">Departments</h4>
+          <nav class="nav flex-column">
+            <a href="mailto:cit@gctbhakkar.edu.pk" class="nav-link text-white-50 ps-0 pb-1">Computer Information Technology</a>
+            <a href="mailto:mt@gctbhakkar.edu.pk" class="nav-link text-white-50 ps-0 pb-1">Mechanical Technology</a>
+            <a href="mailto:et@gctbhakkar.edu.pk" class="nav-link text-white-50 ps-0 pb-1">Electrical Technology</a>
+            <a href="mailto:admissions@gctbhakkar.edu.pk" class="nav-link text-white-50 ps-0 pb-1">Admission Office</a>
+          </nav>
+        </div>
+
+        <!-- Social Media -->
+        <div class="col-md-6 col-lg-3">
+          <h4 class="fw-bold text-warning mb-3">Connect With Us</h4>
+          <p>Follow us on social media for updates and announcements.</p>
+          <div class="social-icons mt-3">
+            <a href="#" class="social-icon facebook">
+              <i class="bi bi-facebook"></i>
+            </a>
+            <a href="#" class="social-icon twitter">
+              <i class="bi bi-twitter"></i>
+            </a>
+            <a href="#" class="social-icon youtube">
+              <i class="bi bi-youtube"></i>
+            </a>
+            <a href="#" class="social-icon instagram">
+              <i class="bi bi-instagram"></i>
+            </a>
+            <a href="#" class="social-icon linkedin">
+              <i class="bi bi-linkedin"></i>
+            </a>
+          </div>
+          
+          <div class="mt-4">
+            <h6>Subscribe to Newsletter</h6>
+            <div class="input-group">
+              <input type="email" class="form-control form-control-sm" placeholder="Your email">
+              <button class="btn btn-warning btn-sm" type="button">Subscribe</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <hr class="border-light my-4">
+
+      <!-- Footer Bottom -->
+      <div class="text-center">
+        <p class="mb-0 fs-6 text-white-50">
+          © 2025 All Rights Reserved — <span class="text-warning fw-semibold">Government College of Technology Bhakkar</span>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <!-- Custom JS -->
+  <script>
+    // Search toggle animation
+    const searchToggle = document.getElementById("searchToggle");
+    const searchInput = document.querySelector(".search-input");
+
+    searchToggle.addEventListener("click", () => {
+      searchInput.classList.toggle("active");
+      const input = searchInput.querySelector("input");
+      if (searchInput.classList.contains("active")) {
+        setTimeout(() => input.focus(), 300);
+      }
+    });
+
+    // Form submission
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      
+      // Get form values
+      const name = document.getElementById('name').value;
+      const email = document.getElementById('email').value;
+      const subject = document.getElementById('subject').value;
+      
+      // Show success message
+      const alertDiv = document.createElement('div');
+      alertDiv.className = 'alert alert-success alert-dismissible fade show';
+      alertDiv.innerHTML = `
+        <strong>Thank you, ${name}!</strong> Your message has been sent successfully. We'll contact you at ${email} regarding "${subject}" soon.
+        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+      `;
+      
+      // Insert alert before form
+      this.parentNode.insertBefore(alertDiv, this);
+      
+      // Reset form
+      this.reset();
+      
+      // Scroll to alert
+      alertDiv.scrollIntoView({ behavior: 'smooth' });
+    });
+
+    // Tour form submission
+    document.getElementById('tourForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      
+      const name = document.getElementById('tourName').value;
+      const date = document.getElementById('tourDate').value;
+      
+      const alertDiv = document.createElement('div');
+      alertDiv.className = 'alert alert-success alert-dismissible fade show';
+      alertDiv.innerHTML = `
+        <strong>Tour Scheduled!</strong> ${name}, your campus tour has been scheduled for ${date}. We'll contact you to confirm the details.
+        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+      `;
+      
+      this.parentNode.insertBefore(alertDiv, this);
+      this.reset();
+      alertDiv.scrollIntoView({ behavior: 'smooth' });
+    });
+
+    // Set minimum date for tour to tomorrow
+    const tomorrow = new Date();
+    tomorrow.setDate(tomorrow.getDate() + 1);
+    document.getElementById('tourDate').min = tomorrow.toISOString().split('T')[0];
+
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        
+        const targetId = this.getAttribute('href');
+        if (targetId === '#') return;
+        
+        const targetElement = document.querySelector(targetId);
+        if (targetElement) {
+          window.scrollTo({
+            top: targetElement.offsetTop - 80,
+            behavior: 'smooth'
+          });
+        }
+      });
+    });
+
+    // Add scroll animation to elements
+    const observerOptions = {
+      threshold: 0.1,
+      rootMargin: '0px 0px -50px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('animate__animated', 'animate__fadeInUp');
+        }
+      });
+    }, observerOptions);
+
+    // Observe all cards
+    document.querySelectorAll('.department-card, .contact-info-card, .contact-form-card, .campus-visit-card').forEach(card => {
+      observer.observe(card);
+    });
+  </script>
+</body>
+</html>

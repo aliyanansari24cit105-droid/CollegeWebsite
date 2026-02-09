@@ -1,0 +1,1083 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admission - GCT Bhakkar</title>
+  <link rel="stylesheet" href="CSS/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="CSS/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="navbar navbar-expand-lg navbar-dark shadow-sm fixed-top">
+    <div class="container-fluid px-4">
+      <!-- Logo + Title -->
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="images/logo.png" alt="Logo" class="rounded-circle me-2" style="width:65px; height:65px;">
+        <div>
+          <h3 class="fw-bold mb-0">GCT Bhakkar</h3>
+          <small class="text-white-50 d-none d-md-block">Government College of Technology</small>
+        </div>
+      </a>
+      
+      <!-- Navbar Toggler -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      
+      <!-- Navbar Links -->
+      <div class="collapse navbar-collapse justify-content-center" id="mainNavbar">
+        <ul class="navbar-nav mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link px-3" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link px-3" href="about.html">About</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link px-3 dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown">
+              Programs
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="courses.html#diploma">Diploma Programs</a></li>
+              <li><a class="dropdown-item" href="courses.html#short-courses">Short Courses</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="admission.html">Admission Process</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link px-3" href="facilities.html">Facilities</a></li>
+          <li class="nav-item"><a class="nav-link px-3" href="events.html">Events</a></li>
+          <li class="nav-item"><a class="nav-link px-3" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      
+      <!-- Call to Action + Search -->
+      <div class="d-flex align-items-center">
+        <a href="#application-form" class="btn btn-warning fw-bold me-3 d-none d-md-inline">
+          Apply Now <i class="bi bi-arrow-right ms-1"></i>
+        </a>
+        
+        <!-- Search -->
+        <div class="search-box position-relative">
+          <button id="searchToggle" class="btn text-white fs-4">
+            <i class="bi bi-search"></i>
+          </button>
+          <div class="search-input position-absolute end-0">
+            <input type="text" class="form-control" placeholder="Search admission...">
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Hero -->
+  <section class="page-hero admission-hero">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-8 mx-auto text-center">
+          <h1 class="display-4 fw-bold mb-4 animate__animated animate__fadeInDown">
+            Admission <span class="text-warning">2025</span>
+          </h1>
+          <p class="lead mb-0 animate__animated animate__fadeInUp animate__delay-1s">
+            Start your journey towards technical excellence. Applications now open!
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Breadcrumb -->
+  <nav aria-label="breadcrumb" class="breadcrumb-nav">
+    <div class="container">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="index.html"><i class="bi bi-house me-1"></i>Home</a></li>
+        <li class="breadcrumb-item"><a href="courses.html">Programs</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Admission</li>
+      </ol>
+    </div>
+  </nav>
+
+  <!-- Admission Process -->
+  <section class="admission-process py-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-12 text-center mb-5">
+          <h2 class="section-title">Admission <span class="text-warning">Process</span></h2>
+          <p class="section-subtitle">Simple steps to join GCT Bhakkar</p>
+        </div>
+      </div>
+      
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <div class="process-step-card">
+            <div class="step-number">1</div>
+            <div class="step-icon">
+              <i class="bi bi-file-earmark-text"></i>
+            </div>
+            <h4>Check Eligibility</h4>
+            <p>Review admission criteria and ensure you meet all requirements for your desired program.</p>
+            <span class="step-duration">Before Applying</span>
+          </div>
+        </div>
+        
+        <div class="col-md-6 col-lg-3">
+          <div class="process-step-card">
+            <div class="step-number">2</div>
+            <div class="step-icon">
+              <i class="bi bi-pencil-square"></i>
+            </div>
+            <h4>Submit Application</h4>
+            <p>Complete the online application form and upload required documents before the deadline.</p>
+            <span class="step-duration">July 1 - 31, 2025</span>
+          </div>
+        </div>
+        
+        <div class="col-md-6 col-lg-3">
+          <div class="process-step-card">
+            <div class="step-number">3</div>
+            <div class="step-icon">
+              <i class="bi bi-card-checklist"></i>
+            </div>
+            <h4>Merit List</h4>
+            <p>Check the merit list published on our website and college notice board.</p>
+            <span class="step-duration">August 15, 2025</span>
+          </div>
+        </div>
+        
+        <div class="col-md-6 col-lg-3">
+          <div class="process-step-card">
+            <div class="step-number">4</div>
+            <div class="step-icon">
+              <i class="bi bi-person-check"></i>
+            </div>
+            <h4>Admission Confirmation</h4>
+            <p>Complete fee submission and document verification to confirm your admission.</p>
+            <span class="step-duration">August 16-25, 2025</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Eligibility Criteria -->
+  <section class="eligibility-criteria py-5 bg-light">
+    <div class="container">
+      <div class="row">
+        <div class="col-12 text-center mb-5">
+          <h2 class="section-title">Eligibility <span class="text-warning">Criteria</span></h2>
+          <p class="section-subtitle">Requirements for diploma and short course admissions</p>
+        </div>
+      </div>
+      
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <div class="eligibility-card">
+            <div class="eligibility-header">
+              <div class="eligibility-icon">
+                <i class="bi bi-mortarboard"></i>
+              </div>
+              <div>
+                <h4>3-Year Diploma Programs</h4>
+                <p>Matriculation / 9th Grade with Science</p>
+              </div>
+            </div>
+            <ul class="eligibility-list">
+              <li>Matriculation (Science Group) with at least 50% marks</li>
+              <li>Minimum 45% marks in Mathematics and Science subjects</li>
+              <li>Age limit: 14-20 years at the time of admission</li>
+              <li>Domicile of Punjab province required</li>
+              <li>No objection certificate from previous institution</li>
+              <li>Medical fitness certificate</li>
+              <li>Character certificate from previous institution</li>
+            </ul>
+            <div class="eligibility-note">
+              <p><i class="bi bi-info-circle me-2"></i> <strong>Note:</strong> Admission is based on merit determined by Matriculation marks.</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-lg-6">
+          <div class="eligibility-card">
+            <div class="eligibility-header">
+              <div class="eligibility-icon">
+                <i class="bi bi-tools"></i>
+              </div>
+              <div>
+                <h4>6-Month Short Courses</h4>
+                <p>Skill Development Programs</p>
+              </div>
+            </div>
+            <ul class="eligibility-list">
+              <li>Minimum Middle Pass (8th Grade) for most courses</li>
+              <li>Age limit: 16-35 years at the time of admission</li>
+              <li>Basic literacy and numeracy skills required</li>
+              <li>No minimum percentage requirement</li>
+              <li>Domicile of Punjab province required</li>
+              <li>Medical fitness certificate for practical courses</li>
+              <li>Character certificate from previous institution or local council</li>
+              <li>Priority given to unemployed youth and women</li>
+            </ul>
+            <div class="eligibility-note">
+              <p><i class="bi bi-info-circle me-2"></i> <strong>Note:</strong> Admission is on first-come, first-served basis. Early application recommended.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Fee Structure -->
+  <section class="fee-structure py-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-12 text-center mb-5">
+          <h2 class="section-title">Fee <span class="text-warning">Structure</span></h2>
+          <p class="section-subtitle">Affordable technical education for all</p>
+        </div>
+      </div>
+      
+      <div class="row g-4">
+        <div class="col-lg-8">
+          <div class="fee-table">
+            <div class="table-header">
+              <h4>Annual Fee Structure (2025-26)</h4>
+            </div>
+            <div class="table-responsive">
+              <table class="table table-hover">
+                <thead>
+                  <tr>
+                    <th>Program</th>
+                    <th>Admission Fee</th>
+                    <th>Tuition Fee (Annual)</th>
+                    <th>Lab/Workshop Fee</th>
+                    <th>Total Annual</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Computer Information Technology</td>
+                    <td>Rs. 2,000</td>
+                    <td>Rs. 8,000</td>
+                    <td>Rs. 3,000</td>
+                    <td class="fee-highlight">Rs. 13,000</td>
+                  </tr>
+                  <tr>
+                    <td>Mechanical Technology</td>
+                    <td>Rs. 2,000</td>
+                    <td>Rs. 8,000</td>
+                    <td>Rs. 4,000</td>
+                    <td class="fee-highlight">Rs. 14,000</td>
+                  </tr>
+                  <tr>
+                    <td>Electrical Technology</td>
+                    <td>Rs. 2,000</td>
+                    <td>Rs. 8,000</td>
+                    <td>Rs. 3,500</td>
+                    <td class="fee-highlight">Rs. 13,500</td>
+                  </tr>
+                  <tr>
+                    <td>Short Courses (6-Month)</td>
+                    <td>Rs. 500</td>
+                    <td>Rs. 3,000</td>
+                    <td>Rs. 1,500</td>
+                    <td class="fee-highlight">Rs. 5,000</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="fee-note">
+              <p><i class="bi bi-info-circle me-2"></i> <strong>Note:</strong> All fees are payable at the beginning of the academic year. Additional examination fees may apply. Payment plans available for deserving students.</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-lg-4">
+          <div class="financial-assistance">
+            <h4>Financial Assistance</h4>
+            <ul>
+              <li>Need-based scholarships available</li>
+              <li>Merit scholarships for top performers</li>
+              <li>TEVTA stipends for deserving students</li>
+              <li>Special quota for orphan students</li>
+              <li>Fee concession for siblings</li>
+              <li>Payment in installments option</li>
+              <li>Part-time work opportunities on campus</li>
+            </ul>
+            <p class="mt-3 mb-0"><small>For scholarship inquiries, contact the admission office.</small></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Scholarship Section -->
+  <section class="scholarship-section py-5 bg-light">
+    <div class="container">
+      <div class="row">
+        <div class="col-12 text-center mb-5">
+          <h2 class="section-title">Scholarships & <span class="text-warning">Stipends</span></h2>
+          <p class="section-subtitle">Financial support for deserving students</p>
+        </div>
+      </div>
+      
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <div class="scholarship-card">
+            <div class="scholarship-badge">
+              <i class="bi bi-award"></i>
+            </div>
+            <h4>Merit Scholarship</h4>
+            <p>For students with outstanding academic performance in Matriculation.</p>
+            <div class="scholarship-amount">75% Fee Waiver</div>
+            <div class="scholarship-criteria">
+              <h6>Eligibility:</h6>
+              <ul>
+                <li>90%+ marks in Matric</li>
+                <li>Top 10 positions in district</li>
+                <li>Annual renewal based on college performance</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-md-6 col-lg-3">
+          <div class="scholarship-card">
+            <div class="scholarship-badge">
+              <i class="bi bi-heart"></i>
+            </div>
+            <h4>Need-Based Scholarship</h4>
+            <p>For financially challenged students with good academic record.</p>
+            <div class="scholarship-amount">50-100% Support</div>
+            <div class="scholarship-criteria">
+              <h6>Eligibility:</h6>
+              <ul>
+                <li>Family income below Rs. 30,000/month</li>
+                <li>60%+ marks in previous exams</li>
+                <li>Recommendation from local council</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-md-6 col-lg-3">
+          <div class="scholarship-card">
+            <div class="scholarship-badge">
+              <i class="bi bi-person-badge"></i>
+            </div>
+            <h4>TEVTA Stipend</h4>
+            <p>Monthly stipend for diploma students from TEVTA Punjab.</p>
+            <div class="scholarship-amount">Rs. 1,500/month</div>
+            <div class="scholarship-criteria">
+              <h6>Eligibility:</h6>
+              <ul>
+                <li>Regular attendance above 85%</li>
+                <li>Passing all semester exams</li>
+                <li>Good conduct record</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-md-6 col-lg-3">
+          <div class="scholarship-card">
+            <div class="scholarship-badge">
+              <i class="bi bi-gender-female"></i>
+            </div>
+            <h4>Women in Tech Scholarship</h4>
+            <p>Special encouragement for female students in technical education.</p>
+            <div class="scholarship-amount">100% Fee Waiver</div>
+            <div class="scholarship-criteria">
+              <h6>Eligibility:</h6>
+              <ul>
+                <li>Female students only</li>
+                <li>70%+ marks in Matric</li>
+                <li>First 20 applicants each year</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Application Form -->
+  <section id="application-form" class="application-form-section py-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-12 text-center mb-5">
+          <h2 class="section-title">Online <span class="text-warning">Application</span></h2>
+          <p class="section-subtitle">Apply now for 2025 admissions</p>
+        </div>
+      </div>
+      
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="application-timeline">
+            <h4>Important Dates</h4>
+            <ul class="timeline-dates">
+              <li>
+                <span class="date-event">Applications Open</span>
+                <span class="date-time">July 1, 2025</span>
+              </li>
+              <li>
+                <span class="date-event">Last Date to Apply</span>
+                <span class="date-time">July 31, 2025</span>
+              </li>
+              <li>
+                <span class="date-event">Merit List Display</span>
+                <span class="date-time">August 15, 2025</span>
+              </li>
+              <li>
+                <span class="date-event">Admission Confirmation</span>
+                <span class="date-time">Aug 16-25, 2025</span>
+              </li>
+              <li>
+                <span class="date-event">Classes Start</span>
+                <span class="date-time">September 1, 2025</span>
+              </li>
+            </ul>
+            <div class="deadline-warning">
+              <p><i class="bi bi-exclamation-triangle me-2"></i> <strong>Deadline:</strong> July 31, 2025 at 11:59 PM</p>
+            </div>
+          </div>
+          
+          <div class="required-documents mt-4">
+            <h4>Required Documents</h4>
+            <ul class="documents-list">
+              <li><i class="bi bi-file-earmark-text"></i> Matriculation Certificate & Marksheet</li>
+              <li><i class="bi bi-file-earmark-person"></i> CNIC/B-Form of Student</li>
+              <li><i class="bi bi-file-earmark-person-fill"></i> CNIC of Father/Guardian</li>
+              <li><i class="bi bi-house"></i> Domicile Certificate</li>
+              <li><i class="bi bi-file-medical"></i> Medical Fitness Certificate</li>
+              <li><i class="bi bi-person-badge"></i> Character Certificate</li>
+              <li><i class="bi bi-camera"></i> 6 Passport Size Photos</li>
+              <li><i class="bi bi-file-check"></i> No Objection Certificate (if applicable)</li>
+            </ul>
+          </div>
+        </div>
+        
+        <div class="col-lg-8">
+          <div class="application-form-card">
+            <div class="form-progress">
+              <div class="step-indicators">
+                <div class="step-indicator active">1</div>
+                <div class="step-indicator">2</div>
+                <div class="step-indicator">3</div>
+                <div class="step-indicator">4</div>
+              </div>
+              <div class="step-line"></div>
+              <div class="step-names d-flex justify-content-between">
+                <small>Personal Info</small>
+                <small>Academic Info</small>
+                <small>Program Choice</small>
+                <small>Documents</small>
+              </div>
+            </div>
+            
+            <form id="admissionForm">
+              <!-- Step 1: Personal Information -->
+              <div class="form-step active" id="step1">
+                <h4 class="mb-4">Personal Information</h4>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label class="form-label">Full Name *</label>
+                    <input type="text" class="form-control" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label">Father's Name *</label>
+                    <input type="text" class="form-control" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label">CNIC/B-Form No *</label>
+                    <input type="text" class="form-control" placeholder="XXXXX-XXXXXXX-X" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label">Date of Birth *</label>
+                    <input type="date" class="form-control" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label">Gender *</label>
+                    <select class="form-select" required>
+                      <option value="">Select Gender</option>
+                      <option value="male">Male</option>
+                      <option value="female">Female</option>
+                    </select>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label">Phone Number *</label>
+                    <input type="tel" class="form-control" required>
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label">Email Address *</label>
+                    <input type="email" class="form-control" required>
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label">Address *</label>
+                    <textarea class="form-control" rows="2" required></textarea>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- Step 2: Academic Information -->
+              <div class="form-step" id="step2">
+                <h4 class="mb-4">Academic Information</h4>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label class="form-label">Matriculation Board *</label>
+                    <select class="form-select" required>
+                      <option value="">Select Board</option>
+                      <option value="bise">BISE Lahore</option>
+                      <option value="bise">BISE Multan</option>
+                      <option value="bise">BISE Rawalpindi</option>
+                      <option value="bise">BISE Faisalabad</option>
+                      <option value="bise">BISE Bahawalpur</option>
+                      <option value="other">Other</option>
+                    </select>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label">Matriculation Year *</label>
+                    <input type="number" class="form-control" min="2010" max="2025" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label">Matric Roll No *</label>
+                    <input type="text" class="form-control" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label">Matric Total Marks *</label>
+                    <input type="number" class="form-control" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label">Obtained Marks *</label>
+                    <input type="number" class="form-control" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label">Percentage *</label>
+                    <input type="number" class="form-control" step="0.01" required>
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label">Previous Institute Name *</label>
+                    <input type="text" class="form-control" required>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- Step 3: Program Choice -->
+              <div class="form-step" id="step3">
+                <h4 class="mb-4">Program Selection</h4>
+                <div class="row g-3">
+                  <div class="col-12">
+                    <label class="form-label">Program Type *</label>
+                    <select class="form-select" id="programType" required>
+                      <option value="">Select Program Type</option>
+                      <option value="diploma">3-Year Diploma Program</option>
+                      <option value="short">6-Month Short Course</option>
+                    </select>
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label">Select Program *</label>
+                    <select class="form-select" id="programSelect" required>
+                      <option value="">Select Program</option>
+                      <optgroup label="Diploma Programs" id="diplomaPrograms">
+                        <option value="cit">Computer Information Technology</option>
+                        <option value="mt">Mechanical Technology</option>
+                        <option value="et">Electrical Technology</option>
+                      </optgroup>
+                      <optgroup label="Short Courses" id="shortCourses" style="display: none;">
+                        <option value="electrician">Domestic Electrician</option>
+                        <option value="painter">Building Painter</option>
+                        <option value="plumber">Plumbing Technician</option>
+                        <option value="construction">Construction Assistant</option>
+                      </optgroup>
+                    </select>
+                  </div>
+                  <div class="col-12">
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" id="hostelRequired">
+                      <label class="form-check-label" for="hostelRequired">
+                        I require hostel accommodation (Additional charges apply)
+                      </label>
+                    </div>
+                  </div>
+                  <div class="col-12">
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" id="scholarshipApply">
+                      <label class="form-check-label" for="scholarshipApply">
+                        I want to apply for scholarship/financial assistance
+                      </label>
+                    </div>
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label">How did you hear about us? *</label>
+                    <select class="form-select" required>
+                      <option value="">Select Option</option>
+                      <option value="friend">Friend/Relative</option>
+                      <option value="website">College Website</option>
+                      <option value="social">Social Media</option>
+                      <option value="newspaper">Newspaper Advertisement</option>
+                      <option value="school">School Career Counselor</option>
+                      <option value="other">Other</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- Step 4: Documents Upload -->
+              <div class="form-step" id="step4">
+                <h4 class="mb-4">Documents Upload</h4>
+                <div class="row g-3">
+                  <div class="col-12">
+                    <div class="upload-area" id="matricCertificate">
+                      <i class="bi bi-cloud-arrow-up"></i>
+                      <p>Matriculation Certificate (PDF/JPEG)</p>
+                      <small>Max file size: 2MB</small>
+                      <input type="file" class="d-none" accept=".pdf,.jpg,.jpeg,.png">
+                    </div>
+                    <div class="upload-preview" id="matricPreview"></div>
+                  </div>
+                  
+                  <div class="col-12">
+                    <div class="upload-area" id="cnicUpload">
+                      <i class="bi bi-cloud-arrow-up"></i>
+                      <p>CNIC/B-Form (PDF/JPEG)</p>
+                      <small>Max file size: 2MB</small>
+                      <input type="file" class="d-none" accept=".pdf,.jpg,.jpeg,.png">
+                    </div>
+                    <div class="upload-preview" id="cnicPreview"></div>
+                  </div>
+                  
+                  <div class="col-12">
+                    <div class="upload-area" id="photoUpload">
+                      <i class="bi bi-cloud-arrow-up"></i>
+                      <p>Passport Size Photo (JPEG/PNG)</p>
+                      <small>Max file size: 1MB</small>
+                      <input type="file" class="d-none" accept=".jpg,.jpeg,.png">
+                    </div>
+                    <div class="upload-preview" id="photoPreview"></div>
+                  </div>
+                  
+                  <div class="col-12">
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" id="declaration" required>
+                      <label class="form-check-label" for="declaration">
+                        I declare that all information provided is true and complete. I understand that providing false information may result in cancellation of admission.
+                      </label>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- Form Navigation -->
+              <div class="form-navigation">
+                <button type="button" class="btn btn-outline-primary" id="prevBtn">Previous</button>
+                <button type="button" class="btn btn-primary" id="nextBtn">Next</button>
+                <button type="submit" class="btn btn-warning" id="submitBtn" style="display: none;">Submit Application</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="admission-faq py-5 bg-light">
+    <div class="container">
+      <div class="row">
+        <div class="col-12 text-center mb-5">
+          <h2 class="section-title">Admission <span class="text-warning">FAQ</span></h2>
+          <p class="section-subtitle">Frequently asked questions about admissions</p>
+        </div>
+      </div>
+      
+      <div class="row">
+        <div class="col-lg-8 mx-auto">
+          <div class="faq-card">
+            <h4>Common Questions</h4>
+            <div class="accordion" id="admissionFAQ">
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                    What is the last date to apply for admission?
+                  </button>
+                </h2>
+                <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#admissionFAQ">
+                  <div class="accordion-body">
+                    The last date to apply for admission for the 2025 academic year is <strong>July 31, 2025</strong>. Late applications may be considered on a case-by-case basis if seats are available.
+                  </div>
+                </div>
+              </div>
+              
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                    Can I apply for multiple programs?
+                  </button>
+                </h2>
+                <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#admissionFAQ">
+                  <div class="accordion-body">
+                    Yes, you can apply for multiple programs, but you will need to submit separate applications for each program. If selected for multiple programs, you will need to choose one program at the time of admission confirmation.
+                  </div>
+                </div>
+              </div>
+              
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                    What documents are required for admission?
+                  </button>
+                </h2>
+                <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#admissionFAQ">
+                  <div class="accordion-body">
+                    Required documents include: Matriculation certificate and marksheet, CNIC/B-Form, father's CNIC, domicile certificate, medical fitness certificate, character certificate, 6 passport size photos, and no objection certificate (if applicable).
+                  </div>
+                </div>
+              </div>
+              
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                    Is hostel accommodation available?
+                  </button>
+                </h2>
+                <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#admissionFAQ">
+                  <div class="accordion-body">
+                    Yes, limited hostel accommodation is available for out-of-town students. Hostel facilities include furnished rooms, meals, and study areas. Hostel fees are separate from tuition fees and are payable monthly.
+                  </div>
+                </div>
+              </div>
+              
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">
+                    What are the scholarship opportunities?
+                  </button>
+                </h2>
+                <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#admissionFAQ">
+                  <div class="accordion-body">
+                    We offer several scholarship programs including merit scholarships (75% fee waiver for top performers), need-based scholarships (50-100% support), TEVTA stipends (Rs. 1,500/month), and special scholarships for female students. Scholarship applications are processed along with admission applications.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Support -->
+  <section class="contact-support py-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-12 text-center mb-5">
+          <h2 class="section-title">Admission <span class="text-warning">Support</span></h2>
+          <p class="section-subtitle">Need help? Contact our admission office</p>
+        </div>
+      </div>
+      
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="support-card">
+            <div class="support-icon">
+              <i class="bi bi-telephone"></i>
+            </div>
+            <h4>Call Us</h4>
+            <p>Speak directly with our admission counselors for immediate assistance.</p>
+            <div class="support-email">0458-11122233</div>
+            <p class="support-hours">Mon-Sat: 9:00 AM - 4:00 PM</p>
+          </div>
+        </div>
+        
+        <div class="col-md-4">
+          <div class="support-card">
+            <div class="support-icon">
+              <i class="bi bi-envelope"></i>
+            </div>
+            <h4>Email Us</h4>
+            <p>Send your queries and we'll respond within 24 hours.</p>
+            <div class="support-email">admissions@gctbhakkar.edu.pk</div>
+            <p class="support-hours">Response within 24 hours</p>
+          </div>
+        </div>
+        
+        <div class="col-md-4">
+          <div class="support-card">
+            <div class="support-icon">
+              <i class="bi bi-geo-alt"></i>
+            </div>
+            <h4>Visit Campus</h4>
+            <p>Schedule a campus tour or visit our admission office in person.</p>
+            <div class="support-email">Admission Office, GCT Bhakkar</div>
+            <p class="support-hours">Mon-Fri: 9:00 AM - 3:00 PM</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="admission-cta-section py-5 bg-primary text-white">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-8">
+          <h2 class="fw-bold mb-3">Ready to Start Your Technical Journey?</h2>
+          <p class="lead mb-0">Don't miss the opportunity to join GCT Bhakkar. Apply now for 2025 admissions!</p>
+        </div>
+        <div class="col-lg-4 text-lg-end">
+          <a href="#application-form" class="btn btn-warning btn-lg px-5 me-2">Apply Online</a>
+          <a href="contact.html" class="btn btn-outline-light btn-lg">Contact Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-white pt-5 pb-3">
+    <div class="container">
+      <div class="row gy-4">
+        <!-- College Info -->
+        <div class="col-md-6 col-lg-3">
+          <h4 class="fw-bold text-warning mb-3">GCT Bhakkar</h4>
+          <p>Shaping bright minds for a brighter tomorrow.</p>
+          <p><i class="bi bi-telephone me-2"></i><span class="text-light">0458-11122233</span></p>
+          <p><i class="bi bi-envelope me-2"></i><a href="mailto:gctbhakkar11@gmail.com" class="text-light text-decoration-none">gctbhakkar11@gmail.com</a></p>
+          <p><i class="bi bi-geo-alt me-2"></i>Near DHQ Hospital, Bhakkar</p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="col-md-6 col-lg-3">
+          <h4 class="fw-bold text-warning mb-3">Admission Info</h4>
+          <nav class="nav flex-column">
+            <a href="#eligibility" class="nav-link text-white-50 ps-0 pb-1">Eligibility Criteria</a>
+            <a href="#fees" class="nav-link text-white-50 ps-0 pb-1">Fee Structure</a>
+            <a href="#scholarships" class="nav-link text-white-50 ps-0 pb-1">Scholarships</a>
+            <a href="#application" class="nav-link text-white-50 ps-0 pb-1">Application Process</a>
+            <a href="#faq" class="nav-link text-white-50 ps-0 pb-1">FAQ</a>
+          </nav>
+        </div>
+
+        <!-- Other Links -->
+        <div class="col-md-6 col-lg-3">
+          <h4 class="fw-bold text-warning mb-3">Quick Links</h4>
+          <nav class="nav flex-column">
+            <a href="index.html" class="nav-link text-white-50 ps-0 pb-1">Home</a>
+            <a href="about.html" class="nav-link text-white-50 ps-0 pb-1">About</a>
+            <a href="courses.html" class="nav-link text-white-50 ps-0 pb-1">Programs</a>
+            <a href="facilities.html" class="nav-link text-white-50 ps-0 pb-1">Facilities</a>
+            <a href="contact.html" class="nav-link text-white-50 ps-0 pb-1">Contact</a>
+          </nav>
+        </div>
+
+        <!-- Contact -->
+        <div class="col-md-6 col-lg-3">
+          <h4 class="fw-bold text-warning mb-3">Admission Office</h4>
+          <p><i class="bi bi-clock me-2"></i>Mon–Sat: 08:00 AM – 03:00 PM</p>
+          <p class="text-white-50">
+            For admission inquiries, visit our admission office or call during office hours.
+          </p>
+          <a href="contact.html" class="btn btn-outline-light btn-sm fw-bold mt-2">Get Directions</a>
+        </div>
+      </div>
+
+      <hr class="border-light my-4">
+
+      <!-- Footer Bottom -->
+      <div class="text-center">
+        <p class="mb-0 fs-6 text-white-50">
+          © 2025 All Rights Reserved — <span class="text-warning fw-semibold">Government College of Technology Bhakkar</span>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <!-- Custom JS -->
+  <script>
+    // Search toggle animation
+    const searchToggle = document.getElementById("searchToggle");
+    const searchInput = document.querySelector(".search-input");
+
+    searchToggle.addEventListener("click", () => {
+      searchInput.classList.toggle("active");
+      const input = searchInput.querySelector("input");
+      if (searchInput.classList.contains("active")) {
+        setTimeout(() => input.focus(), 300);
+      }
+    });
+
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        
+        const targetId = this.getAttribute('href');
+        if (targetId === '#') return;
+        
+        const targetElement = document.querySelector(targetId);
+        if (targetElement) {
+          window.scrollTo({
+            top: targetElement.offsetTop - 80,
+            behavior: 'smooth'
+          });
+        }
+      });
+    });
+
+    // Multi-step form functionality
+    let currentStep = 1;
+    const steps = document.querySelectorAll('.form-step');
+    const stepIndicators = document.querySelectorAll('.step-indicator');
+    const prevBtn = document.getElementById('prevBtn');
+    const nextBtn = document.getElementById('nextBtn');
+    const submitBtn = document.getElementById('submitBtn');
+    const programType = document.getElementById('programType');
+    const diplomaPrograms = document.getElementById('diplomaPrograms');
+    const shortCourses = document.getElementById('shortCourses');
+
+    // Program type selection
+    programType.addEventListener('change', function() {
+      if (this.value === 'diploma') {
+        diplomaPrograms.style.display = 'block';
+        shortCourses.style.display = 'none';
+      } else if (this.value === 'short') {
+        diplomaPrograms.style.display = 'none';
+        shortCourses.style.display = 'block';
+      }
+      document.getElementById('programSelect').value = '';
+    });
+
+    // Form navigation
+    function showStep(step) {
+      steps.forEach((s, index) => {
+        s.classList.toggle('active', index + 1 === step);
+      });
+      
+      stepIndicators.forEach((indicator, index) => {
+        indicator.classList.remove('active', 'completed');
+        if (index + 1 < step) {
+          indicator.classList.add('completed');
+        } else if (index + 1 === step) {
+          indicator.classList.add('active');
+        }
+      });
+      
+      prevBtn.style.display = step === 1 ? 'none' : 'inline-block';
+      nextBtn.style.display = step === steps.length ? 'none' : 'inline-block';
+      submitBtn.style.display = step === steps.length ? 'inline-block' : 'none';
+      
+      currentStep = step;
+    }
+
+    nextBtn.addEventListener('click', () => {
+      if (validateStep(currentStep)) {
+        showStep(currentStep + 1);
+      }
+    });
+
+    prevBtn.addEventListener('click', () => {
+      showStep(currentStep - 1);
+    });
+
+    function validateStep(step) {
+      const currentStepElement = document.getElementById(`step${step}`);
+      const inputs = currentStepElement.querySelectorAll('input[required], select[required], textarea[required]');
+      
+      let isValid = true;
+      inputs.forEach(input => {
+        if (!input.value.trim()) {
+          input.classList.add('is-invalid');
+          isValid = false;
+        } else {
+          input.classList.remove('is-invalid');
+        }
+      });
+      
+      if (!isValid) {
+        alert('Please fill in all required fields before proceeding.');
+      }
+      
+      return isValid;
+    }
+
+    // File upload functionality
+    document.querySelectorAll('.upload-area').forEach(area => {
+      const fileInput = area.querySelector('input[type="file"]');
+      const previewId = area.id.replace('Upload', 'Preview').replace('Certificate', 'Preview');
+      const preview = document.getElementById(previewId);
+      
+      area.addEventListener('click', () => fileInput.click());
+      
+      fileInput.addEventListener('change', function() {
+        if (this.files.length > 0) {
+          const file = this.files[0];
+          const fileName = file.name;
+          const fileSize = (file.size / 1024 / 1024).toFixed(2); // MB
+          
+          if (fileSize > 2) {
+            alert('File size exceeds 2MB limit. Please choose a smaller file.');
+            this.value = '';
+            return;
+          }
+          
+          preview.innerHTML = `
+            <div class="uploaded-file">
+              <div>
+                <i class="bi bi-check-circle-fill text-success"></i>
+                <span>${fileName} (${fileSize} MB)</span>
+              </div>
+              <span class="file-remove" onclick="removeFile('${this.id}')">&times;</span>
+            </div>
+          `;
+          preview.classList.add('active');
+        }
+      });
+    });
+
+    function removeFile(inputId) {
+      const input = document.getElementById(inputId);
+      input.value = '';
+      const previewId = inputId.replace('Upload', 'Preview').replace('Certificate', 'Preview');
+      const preview = document.getElementById(previewId);
+      preview.innerHTML = '';
+      preview.classList.remove('active');
+    }
+
+    // Form submission
+    document.getElementById('admissionForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      
+      if (validateStep(currentStep)) {
+        // Simulate form submission
+        alert('Thank you for your application! We have received your submission and will contact you soon.');
+        this.reset();
+        showStep(1);
+        
+        // Reset file previews
+        document.querySelectorAll('.upload-preview').forEach(preview => {
+          preview.innerHTML = '';
+          preview.classList.remove('active');
+        });
+      }
+    });
+
+    // Add scroll animation to elements
+    const observerOptions = {
+      threshold: 0.1,
+      rootMargin: '0px 0px -50px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('animate__animated', 'animate__fadeInUp');
+        }
+      });
+    }, observerOptions);
+
+    // Observe all cards
+    document.querySelectorAll('.process-step-card, .eligibility-card, .scholarship-card, .support-card, .faq-card').forEach(card => {
+      observer.observe(card);
+    });
+  </script>
+</body>
+</html>

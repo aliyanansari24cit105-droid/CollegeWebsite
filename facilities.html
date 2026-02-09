@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Facilities - GCT Bhakkar</title>
+  <link rel="stylesheet" href="CSS/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="CSS/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="navbar navbar-expand-lg navbar-dark shadow-sm fixed-top">
+    <div class="container-fluid px-4">
+      <!-- Logo + Title -->
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="images/logo.png" alt="Logo" class="rounded-circle me-2" style="width:65px; height:65px;">
+        <div>
+          <h3 class="fw-bold mb-0">GCT Bhakkar</h3>
+          <small class="text-white-50 d-none d-md-block">Government College of Technology</small>
+        </div>
+      </a>
+      
+      <!-- Navbar Toggler -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      
+      <!-- Navbar Links -->
+      <div class="collapse navbar-collapse justify-content-center" id="mainNavbar">
+        <ul class="navbar-nav mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link px-3" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link px-3" href="about.html">About</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link px-3 dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+              Programs
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="courses.html#diploma">Diploma Programs</a></li>
+              <li><a class="dropdown-item" href="courses.html#short-courses">Short Courses</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="admission.html">Admission Process</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link px-3 active" href="facilities.html">Facilities</a></li>
+          <li class="nav-item"><a class="nav-link px-3" href="events.html">Events</a></li>
+          <li class="nav-item"><a class="nav-link px-3" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      
+      <!-- Call to Action + Search -->
+      <div class="d-flex align-items-center">
+        <a href="admission.html" class="btn btn-warning fw-bold me-3 d-none d-md-inline">
+          Apply Now <i class="bi bi-arrow-right ms-1"></i>
+        </a>
+        
+        <!-- Search -->
+        <div class="search-box position-relative">
+          <button id="searchToggle" class="btn text-white fs-4">
+            <i class="bi bi-search"></i>
+          </button>
+          <div class="search-input position-absolute end-0">
+            <input type="text" class="form-control" placeholder="Search facilities...">
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Hero -->
+  <section class="page-hero facilities-hero">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-8 mx-auto text-center">
+          <h1 class="display-4 fw-bold mb-4 animate__animated animate__fadeInDown">
+            Our <span class="text-warning">Facilities</span>
+          </h1>
+          <p class="lead mb-0 animate__animated animate__fadeInUp animate__delay-1s">
+            State-of-the-art infrastructure for quality technical education
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Breadcrumb -->
+  <nav aria-label="breadcrumb" class="breadcrumb-nav">
+    <div class="container">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="index.html"><i class="bi bi-house me-1"></i>Home</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Facilities</li>
+      </ol>
+    </div>
+  </nav>
+
+  <!-- Facilities Overview -->
+  <section class="facilities-overview py-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-8 mx-auto text-center mb-5">
+          <h2 class="section-title">World-Class <span class="text-warning">Infrastructure</span></h2>
+          <p class="section-subtitle">Modern facilities designed to enhance learning and practical training</p>
+        </div>
+      </div>
+      
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="facility-overview-card">
+            <div class="overview-icon">
+              <i class="bi bi-laptop"></i>
+            </div>
+            <h4>Modern Labs</h4>
+            <p>Fully equipped computer and technical labs with latest equipment</p>
+            <a href="#labs" class="btn btn-outline-primary btn-sm">View Labs</a>
+          </div>
+        </div>
+        
+        <div class="col-md-4">
+          <div class="facility-overview-card">
+            <div class="overview-icon">
+              <i class="bi bi-building"></i>
+            </div>
+            <h4>Workshops</h4>
+            <p>Industrial-grade workshops for hands-on technical training</p>
+            <a href="#workshops" class="btn btn-outline-primary btn-sm">View Workshops</a>
+          </div>
+        </div>
+        
+        <div class="col-md-4">
+          <div class="facility-overview-card">
+            <div class="overview-icon">
+              <i class="bi bi-book"></i>
+            </div>
+            <h4>Library</h4>
+            <p>Well-stocked library with technical books and digital resources</p>
+            <a href="#library" class="btn btn-outline-primary btn-sm">View Library</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Computer Labs Section -->
+  <section id="labs" class="labs-section py-5 bg-light">
+    <div class="container">
+      <div class="row align-items-center mb-5">
+        <div class="col-lg-6">
+          <div class="section-header mb-4">
+            <h2 class="section-title-left">Computer <span class="text-warning">Labs</span></h2>
+            <div class="section-divider-left"></div>
+          </div>
+          <p class="lead mb-4">
+            Our computer labs are equipped with the latest hardware and software to provide students with hands-on experience in programming, web development, and network administration.
+          </p>
+          <div class="lab-features">
+            <div class="feature-item">
+              <i class="bi bi-check-circle-fill text-warning"></i>
+              <span>Latest Computer Systems</span>
+            </div>
+            <div class="feature-item">
+              <i class="bi bi-check-circle-fill text-warning"></i>
+              <span>High-Speed Internet</span>
+            </div>
+            <div class="feature-item">
+              <i class="bi bi-check-circle-fill text-warning"></i>
+              <span>Programming Software</span>
+            </div>
+            <div class="feature-item">
+              <i class="bi bi-check-circle-fill text-warning"></i>
+              <span>Network Simulation Tools</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="facility-image-card">
+            <img src="images/IT.jpg" alt="Computer Lab" class="img-fluid rounded">
+            <div class="image-overlay">
+              <h5>Computer Lab 1</h5>
+              <p>Capacity: 40 Students</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Lab Cards -->
+      <div class="row g-4 mt-4">
+        <div class="col-md-4">
+          <div class="lab-card">
+            <div class="lab-img" style="background-image: url('images/clg.jpg');">
+              <div class="lab-badge">CIT Lab</div>
+            </div>
+            <div class="lab-content">
+              <h4>Programming Lab</h4>
+              <p>Equipped with C++, Java, Python, and web development tools for software training.</p>
+              <div class="lab-specs">
+                <span><i class="bi bi-pc-display text-warning"></i> 40 Computers</span>
+                <span><i class="bi bi-wifi text-warning"></i> Wi-Fi Enabled</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-md-4">
+          <div class="lab-card">
+            <div class="lab-img" style="background: linear-gradient(135deg, #032d69, #0540b3);">
+              <div class="lab-badge">Network Lab</div>
+              <div class="lab-icon">
+                <i class="bi bi-hdd-network"></i>
+              </div>
+            </div>
+            <div class="lab-content">
+              <h4>Networking Lab</h4>
+              <p>Complete networking setup with routers, switches, and servers for practical training.</p>
+              <div class="lab-specs">
+                <span><i class="bi bi-router text-warning"></i> Cisco Equipment</span>
+                <span><i class="bi bi-server text-warning"></i> Server Setup</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-md-4">
+          <div class="lab-card">
+            <div class="lab-img" style="background: linear-gradient(135deg, #032d69, #0540b3);">
+              <div class="lab-badge">Hardware Lab</div>
+              <div class="lab-icon">
+                <i class="bi bi-cpu"></i>
+              </div>
+            </div>
+            <div class="lab-content">
+              <h4>Hardware Lab</h4>
+              <p>Computer assembly, troubleshooting, and hardware maintenance training facility.</p>
+              <div class="lab-specs">
+                <span><i class="bi bi-tools text-warning"></i> Repair Tools</span>
+                <span><i class="bi bi-motherboard text-warning"></i> Components</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Workshops Section -->
+  <section id="workshops" class="workshops-section py-5">
+    <div class="container">
+      <div class="row align-items-center mb-5">
+        <div class="col-lg-6 order-lg-2">
+          <div class="section-header mb-4">
+            <h2 class="section-title-left">Technical <span class="text-warning">Workshops</span></h2>
+            <div class="section-divider-left"></div>
+          </div>
+          <p class="lead mb-4">
+            Our industrial-grade workshops provide students with practical training using modern machinery and tools, preparing them for real-world technical challenges.
+          </p>
+          <div class="workshop-features">
+            <div class="feature-item">
+              <i class="bi bi-check-circle-fill text-warning"></i>
+              <span>Modern Machinery</span>
+            </div>
+            <div class="feature-item">
+              <i class="bi bi-check-circle-fill text-warning"></i>
+              <span>Safety Equipment</span>
+            </div>
+            <div class="feature-item">
+              <i class="bi bi-check-circle-fill text-warning"></i>
+              <span>Industrial Tools</span>
+            </div>
+            <div class="feature-item">
+              <i class="bi bi-check-circle-fill text-warning"></i>
+              <span>Expert Supervision</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 order-lg-1">
+          <div class="facility-image-card">
+            <img src="images/MT3.jpg" alt="Mechanical Workshop" class="img-fluid rounded">
+            <div class="image-overlay">
+              <h5>Mechanical Workshop</h5>
+              <p>Industrial Machines & Tools</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Workshop Cards -->
+      <div class="row g-4 mt-4">
+        <div class="col-md-4">
+          <div class="workshop-card">
+            <div class="workshop-img" style="background-image: url('images/MT3.jpg');">
+              <div class="workshop-badge">Mechanical</div>
+            </div>
+            <div class="workshop-content">
+              <h4>Mechanical Workshop</h4>
+              <p>Lathe machines, milling machines, drilling machines, and welding equipment.</p>
+              <div class="workshop-equipment">
+                <span class="equipment-badge">Lathe</span>
+                <span class="equipment-badge">Milling</span>
+                <span class="equipment-badge">Welding</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-md-4">
+          <div class="workshop-card">
+            <div class="workshop-img" style="background-image: url('images/ET.jpg');">
+              <div class="workshop-badge">Electrical</div>
+            </div>
+            <div class="workshop-content">
+              <h4>Electrical Workshop</h4>
+              <p>Complete electrical installation, wiring, and control systems training facility.</p>
+              <div class="workshop-equipment">
+                <span class="equipment-badge">Wiring</span>
+                <span class="equipment-badge">Panels</span>
+                <span class="equipment-badge">Motors</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-md-4">
+          <div class="workshop-card">
+            <div class="workshop-img" style="background: linear-gradient(135deg, #032d69, #0540b3);">
+              <div class="workshop-badge">Electronics</div>
+              <div class="workshop-icon">
+                <i class="bi bi-cpu"></i>
+              </div>
+            </div>
+            <div class="workshop-content">
+              <h4>Electronics Lab</h4>
+              <p>Electronic circuit design, testing, and microcontroller programming facility.</p>
+              <div class="workshop-equipment">
+                <span class="equipment-badge">Oscilloscope</span>
+                <span class="equipment-badge">Microcontrollers</span>
+                <span class="equipment-badge">PCB</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-md-4">
+          <div class="workshop-card">
+            <div class="workshop-img" style="background-image: url('images/CT.jpg');">
+              <div class="workshop-badge">Civil</div>
+            </div>
+            <div class="workshop-content">
+              <h4>Civil Workshop</h4>
+              <p>Material testing, surveying equipment, and construction technology training.</p>
+              <div class="workshop-equipment">
+                <span class="equipment-badge">Surveying</span>
+                <span class="equipment-badge">Testing</span>
+                <span class="equipment-badge">Modeling</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-md-4">
+          <div class="workshop-card">
+            <div class="workshop-img" style="background: linear-gradient(135deg, #032d69, #0540b3);">
+              <div class="workshop-badge">CAD/CAM</div>
+              <div class="workshop-icon">
+                <i class="bi bi-pc-display"></i>
+              </div>
+            </div>
+            <div class="workshop-content">
+              <h4>CAD/CAM Lab</h4>
+              <p>Computer-aided design and manufacturing with modern software and equipment.</p>
+              <div class="workshop-equipment">
+                <span class="equipment-badge">AutoCAD</span>
+                <span class="equipment-badge">SolidWorks</span>
+                <span class="equipment-badge">CNC</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-md-4">
+          <div class="workshop-card">
+            <div class="workshop-img" style="background: linear-gradient(135deg, #032d69, #0540b3);">
+              <div class="workshop-badge">Automotive</div>
+              <div class="workshop-icon">
+                <i class="bi bi-truck"></i>
+              </div>
+            </div>
+            <div class="workshop-content">
+              <h4>Automotive Workshop</h4>
+              <p>Car and motorcycle repair, maintenance, and diagnostics training facility.</p>
+              <div class="workshop-equipment">
+                <span class="equipment-badge">Engine</span>
+                <span class="equipment-badge">Diagnostics</span>
+                <span class="equipment-badge">Tools</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Library Section -->
+  <section id="library" class="library-section py-5 bg-light">
+    <div class="container">
+      <div class="row align-items-center mb-5">
+        <div class="col-lg-6">
+          <div class="section-header mb-4">
+            <h2 class="section-title-left">College <span class="text-warning">Library</span></h2>
+            <div class="section-divider-left"></div>
+          </div>
+          <p class="lead mb-4">
+            Our well-stocked library provides students with access to a vast collection of technical books, journals, and digital resources to support their academic and research needs.
+          </p>
+          <div class="library-stats">
+            <div class="stat-item">
+              <div class="stat-number">5,000+</div>
+              <div class="stat-label">Technical Books</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">50+</div>
+              <div class="stat-label">Journals</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">24/7</div>
+              <div class="stat-label">Digital Access</div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="facility-image-card">
+            <img src="images/clggg.jpg" alt="College Library" class="img-fluid rounded">
+            <div class="image-overlay">
+              <h5>Main Library</h5>
+              <p>Reading & Research Center</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="library-feature">
+            <div class="feature-icon">
+              <i class="bi bi-book"></i>
+            </div>
+            <div class="feature-content">
+              <h4>Book Collection</h4>
+              <p>Comprehensive collection of technical books covering all diploma programs and related subjects.</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-md-6">
+          <div class="library-feature">
+            <div class="feature-icon">
+              <i class="bi bi-journal"></i>
+            </div>
+            <div class="feature-content">
+              <h4>Journals & Magazines</h4>
+              <p>Latest technical journals, magazines, and research papers for students and faculty.</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-md-6">
+          <div class="library-feature">
+            <div class="feature-icon">
+              <i class="bi bi-laptop"></i>
+            </div>
+            <div class="feature-content">
+              <h4>Digital Library</h4>
+              <p>Access to online databases, e-books, and digital resources for research and study.</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-md-6">
+          <div class="library-feature">
+            <div class="feature-icon">
+              <i class="bi bi-people"></i>
+            </div>
+            <div class="feature-content">
+              <h4>Reading Rooms</h4>
+              <p>Spacious and comfortable reading rooms with study tables and individual carrels.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Other Facilities -->
+  <section class="other-facilities py-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-12 text-center mb-5">
+          <h2 class="section-title">Other <span class="text-warning">Facilities</span></h2>
+          <p class="section-subtitle">Additional amenities for students' comfort and development</p>
+        </div>
+      </div>
+      
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="other-facility-card">
+            <div class="facility-icon">
+              <i class="bi bi-building"></i>
+            </div>
+            <div class="facility-content">
+              <h4>Classrooms</h4>
+              <p>Spacious, well-ventilated classrooms equipped with modern teaching aids and multimedia facilities.</p>
+              <ul class="facility-list">
+                <li>Multimedia Projectors</li>
+                <li>Comfortable Seating</li>
+                <li>Whiteboards</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-md-6 col-lg-4">
+          <div class="other-facility-card">
+            <div class="facility-icon">
+              <i class="bi bi-people"></i>
+            </div>
+            <div class="facility-content">
+              <h4>Auditorium</h4>
+              <p>300-seat auditorium for seminars, workshops, conferences, and cultural events.</p>
+              <ul class="facility-list">
+                <li>Sound System</li>
+                <li>Projection Screen</li>
+                <li>Stage Facilities</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-md-6 col-lg-4">
+          <div class="other-facility-card">
+            <div class="facility-icon">
+              <i class="bi bi-cup"></i>
+            </div>
+            <div class="facility-content">
+              <h4>Cafeteria</h4>
+              <p>Clean and hygienic cafeteria serving healthy and affordable meals for students and staff.</p>
+              <ul class="facility-list">
+                <li>Healthy Meals</li>
+                <li>Snack Counter</li>
+                <li>Seating Area</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-md-6 col-lg-4">
+          <div class="other-facility-card">
+            <div class="facility-icon">
+              <i class="bi bi-truck"></i>
+            </div>
+            <div class="facility-content">
+              <h4>Transportation</h4>
+              <p>College bus service covering major routes in Bhakkar and nearby areas for student convenience.</p>
+              <ul class="facility-list">
+                <li>Multiple Routes</li>
+                <li>Safe Transport</li>
+                <li>Affordable Fare</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-md-6 col-lg-4">
+          <div class="other-facility-card">
+            <div class="facility-icon">
+              <i class="bi bi-heart-pulse"></i>
+            </div>
+            <div class="facility-content">
+              <h4>Medical Room</h4>
+              <p>First-aid medical facility with basic medicines and equipment for emergency situations.</p>
+              <ul class="facility-list">
+                <li>First Aid</li>
+                <li>Basic Medicines</li>
+                <li>Trained Staff</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-md-6 col-lg-4">
+          <div class="other-facility-card">
+            <div class="facility-icon">
+              <i class="bi bi-bicycle"></i>
+            </div>
+            <div class="facility-content">
+              <h4>Sports Facilities</h4>
+              <p>Cricket ground, basketball court, and indoor games for physical fitness and recreation.</p>
+              <ul class="facility-list">
+                <li>Cricket Ground</li>
+                <li>Basketball Court</li>
+                <li>Indoor Games</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Facilities Gallery -->
+  <section class="facilities-gallery py-5 bg-light">
+    <div class="container">
+      <div class="row">
+        <div class="col-12 text-center mb-5">
+          <h2 class="section-title">Facilities <span class="text-warning">Gallery</span></h2>
+          <p class="section-subtitle">Explore our campus through pictures</p>
+        </div>
+      </div>
+      
+      <div class="row g-3">
+        <div class="col-md-4">
+          <div class="gallery-item">
+            <img src="images/collegepic.jpg" alt="Campus View" class="img-fluid rounded">
+            <div class="gallery-caption">Main Campus</div>
+          </div>
+        </div>
+        
+        <div class="col-md-4">
+          <div class="gallery-item">
+            <img src="images/IT.jpg" alt="Computer Lab" class="img-fluid rounded">
+            <div class="gallery-caption">Computer Lab</div>
+          </div>
+        </div>
+        
+        <div class="col-md-4">
+          <div class="gallery-item">
+            <img src="images/MT3.jpg" alt="Workshop" class="img-fluid rounded">
+            <div class="gallery-caption">Mechanical Workshop</div>
+          </div>
+        </div>
+        
+        <div class="col-md-6">
+          <div class="gallery-item">
+            <img src="images/clggg.jpg" alt="Library" class="img-fluid rounded">
+            <div class="gallery-caption">Library</div>
+          </div>
+        </div>
+        
+        <div class="col-md-6">
+          <div class="gallery-item">
+            <img src="images/collegepic2.jpg" alt="Classroom" class="img-fluid rounded">
+            <div class="gallery-caption">Classroom</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-white pt-5 pb-3">
+    <div class="container">
+      <div class="row gy-4">
+        <!-- College Info -->
+        <div class="col-md-6 col-lg-3">
+          <h4 class="fw-bold text-warning mb-3">GCT Bhakkar</h4>
+          <p>Shaping bright minds for a brighter tomorrow.</p>
+          <p><i class="bi bi-telephone me-2"></i><span class="text-light">0458-11122233</span></p>
+          <p><i class="bi bi-envelope me-2"></i><a href="mailto:gctbhakkar11@gmail.com" class="text-light text-decoration-none">gctbhakkar11@gmail.com</a></p>
+          <p><i class="bi bi-geo-alt me-2"></i>Near DHQ Hospital, Bhakkar</p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="col-md-6 col-lg-3">
+          <h4 class="fw-bold text-warning mb-3">Facilities</h4>
+          <nav class="nav flex-column">
+            <a href="#labs" class="nav-link text-white-50 ps-0 pb-1">Computer Labs</a>
+            <a href="#workshops" class="nav-link text-white-50 ps-0 pb-1">Workshops</a>
+            <a href="#library" class="nav-link text-white-50 ps-0 pb-1">Library</a>
+            <a href="#classrooms" class="nav-link text-white-50 ps-0 pb-1">Classrooms</a>
+            <a href="#sports" class="nav-link text-white-50 ps-0 pb-1">Sports Facilities</a>
+          </nav>
+        </div>
+
+        <!-- Other Links -->
+        <div class="col-md-6 col-lg-3">
+          <h4 class="fw-bold text-warning mb-3">Quick Links</h4>
+          <nav class="nav flex-column">
+            <a href="index.html" class="nav-link text-white-50 ps-0 pb-1">Home</a>
+            <a href="about.html" class="nav-link text-white-50 ps-0 pb-1">About</a>
+            <a href="courses.html" class="nav-link text-white-50 ps-0 pb-1">Programs</a>
+            <a href="admission.html" class="nav-link text-white-50 ps-0 pb-1">Admission</a>
+            <a href="contact.html" class="nav-link text-white-50 ps-0 pb-1">Contact</a>
+          </nav>
+        </div>
+
+        <!-- Contact -->
+        <div class="col-md-6 col-lg-3">
+          <h4 class="fw-bold text-warning mb-3">Visit Campus</h4>
+          <p><i class="bi bi-clock me-2"></i>Mon–Sat: 08:00 AM – 03:00 PM</p>
+          <p class="text-white-50">
+            Schedule a campus tour to see our facilities firsthand. Contact us to arrange a visit.
+          </p>
+          <a href="contact.html" class="btn btn-outline-light btn-sm fw-bold mt-2">Schedule Tour</a>
+        </div>
+      </div>
+
+      <hr class="border-light my-4">
+
+      <!-- Footer Bottom -->
+      <div class="text-center">
+        <p class="mb-0 fs-6 text-white-50">
+          © 2025 All Rights Reserved — <span class="text-warning fw-semibold">Government College of Technology Bhakkar</span>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <!-- Custom JS -->
+  <script>
+    // Search toggle animation
+    const searchToggle = document.getElementById("searchToggle");
+    const searchInput = document.querySelector(".search-input");
+
+    searchToggle.addEventListener("click", () => {
+      searchInput.classList.toggle("active");
+      const input = searchInput.querySelector("input");
+      if (searchInput.classList.contains("active")) {
+        setTimeout(() => input.focus(), 300);
+      }
+    });
+
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        
+        const targetId = this.getAttribute('href');
+        if (targetId === '#') return;
+        
+        const targetElement = document.querySelector(targetId);
+        if (targetElement) {
+          window.scrollTo({
+            top: targetElement.offsetTop - 80,
+            behavior: 'smooth'
+          });
+        }
+      });
+    });
+
+    // Gallery lightbox effect
+    document.querySelectorAll('.gallery-item img').forEach(img => {
+      img.addEventListener('click', function() {
+        const modal = document.createElement('div');
+        modal.style.position = 'fixed';
+        modal.style.top = '0';
+        modal.style.left = '0';
+        modal.style.width = '100%';
+        modal.style.height = '100%';
+        modal.style.backgroundColor = 'rgba(0,0,0,0.9)';
+        modal.style.zIndex = '9999';
+        modal.style.display = 'flex';
+        modal.style.alignItems = 'center';
+        modal.style.justifyContent = 'center';
+        
+        const modalImg = document.createElement('img');
+        modalImg.src = this.src;
+        modalImg.style.maxWidth = '90%';
+        modalImg.style.maxHeight = '90%';
+        modalImg.style.objectFit = 'contain';
+        
+        modal.appendChild(modalImg);
+        
+        modal.addEventListener('click', function() {
+          document.body.removeChild(modal);
+        });
+        
+        document.body.appendChild(modal);
+      });
+    });
+
+    // Add scroll animation to elements
+    const observerOptions = {
+      threshold: 0.1,
+      rootMargin: '0px 0px -50px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('animate__animated', 'animate__fadeInUp');
+        }
+      });
+    }, observerOptions);
+
+    // Observe all cards
+    document.querySelectorAll('.facility-overview-card, .lab-card, .workshop-card, .other-facility-card, .library-feature').forEach(card => {
+      observer.observe(card);
+    });
+  </script>
+</body>
+</html>

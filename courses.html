@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Programs & Courses - GCT Bhakkar</title>
+  <link rel="stylesheet" href="CSS/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="CSS/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="navbar navbar-expand-lg navbar-dark shadow-sm fixed-top">
+    <div class="container-fluid px-4">
+      <!-- Logo + Title -->
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="images/logo.png" alt="Logo" class="rounded-circle me-2" style="width:65px; height:65px;">
+        <div>
+          <h3 class="fw-bold mb-0">GCT Bhakkar</h3>
+          <small class="text-white-50 d-none d-md-block">Government College of Technology</small>
+        </div>
+      </a>
+      
+      <!-- Navbar Toggler -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      
+      <!-- Navbar Links -->
+      <div class="collapse navbar-collapse justify-content-center" id="mainNavbar">
+        <ul class="navbar-nav mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link px-3" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link px-3" href="about.html">About</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link px-3 active dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+              Programs
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#diploma">Diploma Programs</a></li>
+              <li><a class="dropdown-item" href="#short-courses">Short Courses</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="admission.html">Admission Process</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link px-3" href="facilities.html">Facilities</a></li>
+          <li class="nav-item"><a class="nav-link px-3" href="events.html">Events</a></li>
+          <li class="nav-item"><a class="nav-link px-3" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      
+      <!-- Call to Action + Search -->
+      <div class="d-flex align-items-center">
+        <a href="admission.html" class="btn btn-warning fw-bold me-3 d-none d-md-inline">
+          Apply Now <i class="bi bi-arrow-right ms-1"></i>
+        </a>
+        
+        <!-- Search -->
+        <div class="search-box position-relative">
+          <button id="searchToggle" class="btn text-white fs-4">
+            <i class="bi bi-search"></i>
+          </button>
+          <div class="search-input position-absolute end-0">
+            <input type="text" class="form-control" placeholder="Search courses...">
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Hero -->
+  <section class="page-hero programs-hero">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-8 mx-auto text-center">
+          <h1 class="display-4 fw-bold mb-4 animate__animated animate__fadeInDown">
+            Our <span class="text-warning">Programs</span> & Courses
+          </h1>
+          <p class="lead mb-0 animate__animated animate__fadeInUp animate__delay-1s">
+            Industry-relevant technical education for a successful career
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Breadcrumb -->
+  <nav aria-label="breadcrumb" class="breadcrumb-nav">
+    <div class="container">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="index.html"><i class="bi bi-house me-1"></i>Home</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Programs</li>
+      </ol>
+    </div>
+  </nav>
+
+  <!-- Programs Overview -->
+  <section class="programs-overview py-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-8 mx-auto text-center mb-5">
+          <h2 class="section-title">Technical <span class="text-warning">Education</span> Programs</h2>
+          <p class="section-subtitle">Choose from our comprehensive range of diploma programs and short-term courses</p>
+        </div>
+      </div>
+      
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="program-overview-card">
+            <div class="overview-icon">
+              <i class="bi bi-mortarboard"></i>
+            </div>
+            <h4>Diploma Programs</h4>
+            <p>3-year comprehensive technical education with TEVTA certification</p>
+            <a href="#diploma" class="btn btn-outline-primary btn-sm">Explore Programs</a>
+          </div>
+        </div>
+        
+        <div class="col-md-4">
+          <div class="program-overview-card">
+            <div class="overview-icon">
+              <i class="bi bi-tools"></i>
+            </div>
+            <h4>Short Courses</h4>
+            <p>6-month skill development programs for immediate employment</p>
+            <a href="#short-courses" class="btn btn-outline-primary btn-sm">View Courses</a>
+          </div>
+        </div>
+        
+        <div class="col-md-4">
+          <div class="program-overview-card">
+            <div class="overview-icon">
+              <i class="bi bi-briefcase"></i>
+            </div>
+            <h4>Career Opportunities</h4>
+            <p>90% placement rate with leading technical companies</p>
+            <a href="#careers" class="btn btn-outline-primary btn-sm">Career Paths</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Diploma Programs -->
+  <section id="diploma" class="diploma-programs py-5 bg-light">
+    <div class="container">
+      <div class="row">
+        <div class="col-12 text-center mb-5">
+          <h2 class="section-title">Diploma <span class="text-warning">Programs</span></h2>
+          <p class="section-subtitle">Three-year technical programs recognized by TEVTA Punjab</p>
+        </div>
+      </div>
+      
+      <!-- CIT -->
+      <div id="cit" class="program-detail-card mb-5">
+        <div class="row g-4">
+          <div class="col-lg-4">
+            <div class="program-image">
+              <img src="images/IT.jpg" alt="CIT" class="img-fluid rounded">
+              <div class="program-badge">3 Years</div>
+            </div>
+          </div>
+          <div class="col-lg-8">
+            <div class="program-info">
+              <div class="program-header">
+                <h3 class="program-name">Computer Information Technology</h3>
+                <span class="program-code">CIT</span>
+              </div>
+              <p class="program-description">
+                Comprehensive training in programming, web development, networking, and database management. 
+                Prepares students for careers in software development, IT support, and network administration.
+              </p>
+              
+              <div class="program-details">
+                <div class="detail-item">
+                  <i class="bi bi-clock text-warning"></i>
+                  <span>Duration: 3 Years (6 Semesters)</span>
+                </div>
+                <div class="detail-item">
+                  <i class="bi bi-people text-warning"></i>
+                  <span>Seats: 60 per batch</span>
+                </div>
+                <div class="detail-item">
+                  <i class="bi bi-award text-warning"></i>
+                  <span>Certification: TEVTA Punjab</span>
+                </div>
+              </div>
+              
+              <h5 class="mt-4 mb-3">Course Highlights</h5>
+              <div class="course-highlights">
+                <span class="highlight-badge">Programming</span>
+                <span class="highlight-badge">Web Development</span>
+                <span class="highlight-badge">Networking</span>
+                <span class="highlight-badge">Database Management</span>
+                <span class="highlight-badge">Software Engineering</span>
+              </div>
+              
+              <div class="program-actions mt-4">
+                <a href="admission.html" class="btn btn-primary me-2">Apply Now</a>
+                <a href="#syllabus-cit" class="btn btn-outline-primary">View Syllabus</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- MT -->
+      <div id="mt" class="program-detail-card mb-5">
+        <div class="row g-4">
+          <div class="col-lg-4">
+            <div class="program-image">
+              <img src="images/MT3.jpg" alt="Mechanical Technology" class="img-fluid rounded">
+              <div class="program-badge">3 Years</div>
+            </div>
+          </div>
+          <div class="col-lg-8">
+            <div class="program-info">
+              <div class="program-header">
+                <h3 class="program-name">Mechanical Technology</h3>
+                <span class="program-code">MT</span>
+              </div>
+              <p class="program-description">
+                Training in machine design, manufacturing processes, automation, and maintenance systems. 
+                Equips students with skills for mechanical engineering, production, and industrial maintenance roles.
+              </p>
+              
+              <div class="program-details">
+                <div class="detail-item">
+                  <i class="bi bi-clock text-warning"></i>
+                  <span>Duration: 3 Years (6 Semesters)</span>
+                </div>
+                <div class="detail-item">
+                  <i class="bi bi-people text-warning"></i>
+                  <span>Seats: 60 per batch</span>
+                </div>
+                <div class="detail-item">
+                  <i class="bi bi-award text-warning"></i>
+                  <span>Certification: TEVTA Punjab</span>
+                </div>
+              </div>
+              
+              <h5 class="mt-4 mb-3">Course Highlights</h5>
+              <div class="course-highlights">
+                <span class="highlight-badge">Machine Design</span>
+                <span class="highlight-badge">Manufacturing</span>
+                <span class="highlight-badge">CAD/CAM</span>
+                <span class="highlight-badge">Automation</span>
+                <span class="highlight-badge">Maintenance</span>
+              </div>
+              
+              <div class="program-actions mt-4">
+                <a href="admission.html" class="btn btn-primary me-2">Apply Now</a>
+                <a href="#syllabus-mt" class="btn btn-outline-primary">View Syllabus</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- ET -->
+      <div id="et" class="program-detail-card mb-5">
+        <div class="row g-4">
+          <div class="col-lg-4">
+            <div class="program-image">
+              <img src="images/ET.jpg" alt="Electrical Technology" class="img-fluid rounded">
+              <div class="program-badge">3 Years</div>
+            </div>
+          </div>
+          <div class="col-lg-8">
+            <div class="program-info">
+              <div class="program-header">
+                <h3 class="program-name">Electrical Technology</h3>
+                <span class="program-code">ET</span>
+              </div>
+              <p class="program-description">
+                Comprehensive electrical engineering training covering power systems, circuits, control systems, 
+                and electrical installations. Prepares for careers in power distribution, electrical maintenance, 
+                and industrial automation.
+              </p>
+              
+              <div class="program-details">
+                <div class="detail-item">
+                  <i class="bi bi-clock text-warning"></i>
+                  <span>Duration: 3 Years (6 Semesters)</span>
+                </div>
+                <div class="detail-item">
+                  <i class="bi bi-people text-warning"></i>
+                  <span>Seats: 60 per batch</span>
+                </div>
+                <div class="detail-item">
+                  <i class="bi bi-award text-warning"></i>
+                  <span>Certification: TEVTA Punjab</span>
+                </div>
+              </div>
+              
+              <h5 class="mt-4 mb-3">Course Highlights</h5>
+              <div class="course-highlights">
+                <span class="highlight-badge">Power Systems</span>
+                <span class="highlight-badge">Circuits</span>
+                <span class="highlight-badge">Control Systems</span>
+                <span class="highlight-badge">Installations</span>
+                <span class="highlight-badge">Renewable Energy</span>
+              </div>
+              
+              <div class="program-actions mt-4">
+                <a href="admission.html" class="btn btn-primary me-2">Apply Now</a>
+                <a href="#syllabus-et" class="btn btn-outline-primary">View Syllabus</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- CT -->
+      <div id="ct" class="program-detail-card mb-5">
+        <div class="row g-4">
+          <div class="col-lg-4">
+            <div class="program-image">
+              <img src="images/CT.jpg" alt="Civil Technology" class="img-fluid rounded">
+              <div class="program-badge">3 Years</div>
+            </div>
+          </div>
+          <div class="col-lg-8">
+            <div class="program-info">
+              <div class="program-header">
+                <h3 class="program-name">Civil Technology</h3>
+                <span class="program-code">CT</span>
+              </div>
+              <p class="program-description">
+                Training in construction technology, surveying, structural design, and project management. 
+                Prepares students for careers in construction management, site supervision, and civil engineering.
+              </p>
+              
+              <div class="program-details">
+                <div class="detail-item">
+                  <i class="bi bi-clock text-warning"></i>
+                  <span>Duration: 3 Years (6 Semesters)</span>
+                </div>
+                <div class="detail-item">
+                  <i class="bi bi-people text-warning"></i>
+                  <span>Seats: 60 per batch</span>
+                </div>
+                <div class="detail-item">
+                  <i class="bi bi-award text-warning"></i>
+                  <span>Certification: TEVTA Punjab</span>
+                </div>
+              </div>
+              
+              <h5 class="mt-4 mb-3">Course Highlights</h5>
+              <div class="course-highlights">
+                <span class="highlight-badge">Construction</span>
+                <span class="highlight-badge">Surveying</span>
+                <span class="highlight-badge">Structural Design</span>
+                <span class="highlight-badge">Project Management</span>
+                <span class="highlight-badge">Estimation</span>
+              </div>
+              
+              <div class="program-actions mt-4">
+                <a href="admission.html" class="btn btn-primary me-2">Apply Now</a>
+                <a href="#syllabus-ct" class="btn btn-outline-primary">View Syllabus</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Electronics Technology -->
+      <div id="electronics" class="program-detail-card">
+        <div class="row g-4">
+          <div class="col-lg-4">
+            <div class="program-image">
+              <img src="images/Elect.jpg" alt="Electronics Technology" class="img-fluid rounded">
+              <div class="program-badge">3 Years</div>
+            </div>
+          </div>
+          <div class="col-lg-8">
+            <div class="program-info">
+              <div class="program-header">
+                <h3 class="program-name">Electronics Technology</h3>
+                <span class="program-code">ELECT</span>
+              </div>
+              <p class="program-description">
+                Specialized training in electronic circuits, microcontrollers, communication systems, and automation. 
+                Prepares for careers in electronics manufacturing, telecommunications, and industrial automation.
+              </p>
+              
+              <div class="program-details">
+                <div class="detail-item">
+                  <i class="bi bi-clock text-warning"></i>
+                  <span>Duration: 3 Years (6 Semesters)</span>
+                </div>
+                <div class="detail-item">
+                  <i class="bi bi-people text-warning"></i>
+                  <span>Seats: 60 per batch</span>
+                </div>
+                <div class="detail-item">
+                  <i class="bi bi-award text-warning"></i>
+                  <span>Certification: TEVTA Punjab</span>
+                </div>
+              </div>
+              
+              <h5 class="mt-4 mb-3">Course Highlights</h5>
+              <div class="course-highlights">
+                <span class="highlight-badge">Electronics</span>
+                <span class="highlight-badge">Microcontrollers</span>
+                <span class="highlight-badge">Communication</span>
+                <span class="highlight-badge">Automation</span>
+                <span class="highlight-badge">Instrumentation</span>
+              </div>
+              
+              <div class="program-actions mt-4">
+                <a href="admission.html" class="btn btn-primary me-2">Apply Now</a>
+                <a href="#syllabus-elect" class="btn btn-outline-primary">View Syllabus</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Short Courses -->
+  <section id="short-courses" class="short-courses-detailed py-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-12 text-center mb-5">
+          <h2 class="section-title">Short-Term <span class="text-warning">Courses</span></h2>
+          <p class="section-subtitle">6-month skill development programs for immediate employment</p>
+        </div>
+      </div>
+      
+      <div class="row g-4">
+        <!-- Electrician -->
+        <div class="col-md-6 col-lg-4">
+          <div class="short-course-card">
+            <div class="course-img" style="background-image: url('images/Electrician.jpg');">
+              <div class="course-duration">6 Months</div>
+            </div>
+            <div class="course-content">
+              <h4 class="course-title">Domestic & General Electrician</h4>
+              <p class="course-description">
+                Complete training in electrical installation, repair, and safety for residential and commercial buildings.
+              </p>
+              <div class="course-features">
+                <div class="feature-item">
+                  <i class="bi bi-check-circle text-warning"></i>
+                  <span>Wiring & Installation</span>
+                </div>
+                <div class="feature-item">
+                  <i class="bi bi-check-circle text-warning"></i>
+                  <span>Circuit Troubleshooting</span>
+                </div>
+                <div class="feature-item">
+                  <i class="bi bi-check-circle text-warning"></i>
+                  <span>Safety Standards</span>
+                </div>
+              </div>
+              <div class="course-footer">
+                <span class="certificate-badge">TEVTA Certified</span>
+                <a href="admission.html" class="btn btn-primary btn-sm">Enroll Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Painter -->
+        <div class="col-md-6 col-lg-4">
+          <div class="short-course-card">
+            <div class="course-img" style="background-image: url('images/Painter.jpg');">
+              <div class="course-duration">6 Months</div>
+            </div>
+            <div class="course-content">
+              <h4 class="course-title">Building Painter</h4>
+              <p class="course-description">
+                Professional painting and finishing techniques for modern interior and exterior decoration.
+              </p>
+              <div class="course-features">
+                <div class="feature-item">
+                  <i class="bi bi-check-circle text-warning"></i>
+                  <span>Surface Preparation</span>
+                </div>
+                <div class="feature-item">
+                  <i class="bi bi-check-circle text-warning"></i>
+                  <span>Color Mixing</span>
+                </div>
+                <div class="feature-item">
+                  <i class="bi bi-check-circle text-warning"></i>
+                  <span>Finishing Techniques</span>
+                </div>
+              </div>
+              <div class="course-footer">
+                <span class="certificate-badge">TEVTA Certified</span>
+                <a href="admission.html" class="btn btn-primary btn-sm">Enroll Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Plumber -->
+        <div class="col-md-6 col-lg-4">
+          <div class="short-course-card">
+            <div class="course-img" style="background-image: url('images/Plumber.jpg');">
+              <div class="course-duration">6 Months</div>
+            </div>
+            <div class="course-content">
+              <h4 class="course-title">Sanitary & Water Line Technician</h4>
+              <p class="course-description">
+                Complete plumbing installation, pipe fitting, and maintenance skills for residential and industrial environments.
+              </p>
+              <div class="course-features">
+                <div class="feature-item">
+                  <i class="bi bi-check-circle text-warning"></i>
+                  <span>Pipe Installation</span>
+                </div>
+                <div class="feature-item">
+                  <i class="bi bi-check-circle text-warning"></i>
+                  <span>Sanitary Systems</span>
+                </div>
+                <div class="feature-item">
+                  <i class="bi bi-check-circle text-warning"></i>
+                  <span>Maintenance & Repair</span>
+                </div>
+              </div>
+              <div class="course-footer">
+                <span class="certificate-badge">TEVTA Certified</span>
+                <a href="admission.html" class="btn btn-primary btn-sm">Enroll Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Construction -->
+        <div class="col-md-6 col-lg-4">
+          <div class="short-course-card">
+            <div class="course-img" style="background-image: url('images/construction.jpg');">
+              <div class="course-duration">6 Months</div>
+            </div>
+            <div class="course-content">
+              <h4 class="course-title">Shuttering & Scaffolding</h4>
+              <p class="course-description">
+                Hands-on training in shuttering and scaffolding for construction projects, focusing on structure safety and precision.
+              </p>
+              <div class="course-features">
+                <div class="feature-item">
+                  <i class="bi bi-check-circle text-warning"></i>
+                  <span>Formwork Techniques</span>
+                </div>
+                <div class="feature-item">
+                  <i class="bi bi-check-circle text-warning"></i>
+                  <span>Scaffolding Setup</span>
+                </div>
+                <div class="feature-item">
+                  <i class="bi bi-check-circle text-warning"></i>
+                  <span>Safety Standards</span>
+                </div>
+              </div>
+              <div class="course-footer">
+                <span class="certificate-badge">TEVTA Certified</span>
+                <a href="admission.html" class="btn btn-primary btn-sm">Enroll Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Additional Courses -->
+        <div class="col-md-6 col-lg-4">
+          <div class="short-course-card">
+            <div class="course-img" style="background: linear-gradient(135deg, #032d69, #0540b3);">
+              <div class="course-duration">6 Months</div>
+              <div class="course-icon">
+                <i class="bi bi-wrench"></i>
+              </div>
+            </div>
+            <div class="course-content">
+              <h4 class="course-title">Welding Technician</h4>
+              <p class="course-description">
+                Professional welding techniques including arc, MIG, TIG, and gas welding for industrial applications.
+              </p>
+              <div class="course-features">
+                <div class="feature-item">
+                  <i class="bi bi-check-circle text-warning"></i>
+                  <span>Arc Welding</span>
+                </div>
+                <div class="feature-item">
+                  <i class="bi bi-check-circle text-warning"></i>
+                  <span>MIG/TIG Welding</span>
+                </div>
+                <div class="feature-item">
+                  <i class="bi bi-check-circle text-warning"></i>
+                  <span>Safety Procedures</span>
+                </div>
+              </div>
+              <div class="course-footer">
+                <span class="certificate-badge">TEVTA Certified</span>
+                <a href="admission.html" class="btn btn-primary btn-sm">Enroll Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-md-6 col-lg-4">
+          <div class="short-course-card">
+            <div class="course-img" style="background: linear-gradient(135deg, #032d69, #0540b3);">
+              <div class="course-duration">6 Months</div>
+              <div class="course-icon">
+                <i class="bi bi-tools"></i>
+              </div>
+            </div>
+            <div class="course-content">
+              <h4 class="course-title">Auto Mechanic</h4>
+              <p class="course-description">
+                Comprehensive automotive repair and maintenance training for cars, motorcycles, and small engines.
+              </p>
+              <div class="course-features">
+                <div class="feature-item">
+                  <i class="bi bi-check-circle text-warning"></i>
+                  <span>Engine Repair</span>
+                </div>
+                <div class="feature-item">
+                  <i class="bi bi-check-circle text-warning"></i>
+                  <span>Electrical Systems</span>
+                </div>
+                <div class="feature-item">
+                  <i class="bi bi-check-circle text-warning"></i>
+                  <span>Maintenance</span>
+                </div>
+              </div>
+              <div class="course-footer">
+                <span class="certificate-badge">TEVTA Certified</span>
+                <a href="admission.html" class="btn btn-primary btn-sm">Enroll Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Career Opportunities -->
+  <section id="careers" class="career-opportunities py-5 bg-light">
+    <div class="container">
+      <div class="row">
+        <div class="col-12 text-center mb-5">
+          <h2 class="section-title">Career <span class="text-warning">Opportunities</span></h2>
+          <p class="section-subtitle">Where our graduates are making a difference</p>
+        </div>
+      </div>
+      
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="career-card">
+            <div class="career-icon">
+              <i class="bi bi-laptop"></i>
+            </div>
+            <h4>IT & Software</h4>
+            <p>Software Developer, Network Administrator, Web Developer, Database Administrator</p>
+          </div>
+        </div>
+        
+        <div class="col-md-4">
+          <div class="career-card">
+            <div class="career-icon">
+              <i class="bi bi-gear"></i>
+            </div>
+            <h4>Manufacturing</h4>
+            <p>Production Supervisor, Quality Control, Maintenance Engineer, CAD Operator</p>
+          </div>
+        </div>
+        
+        <div class="col-md-4">
+          <div class="career-card">
+            <div class="career-icon">
+              <i class="bi bi-lightning-charge"></i>
+            </div>
+            <h4>Power & Energy</h4>
+            <p>Electrical Technician, Power Plant Operator, Maintenance Supervisor, Renewable Energy</p>
+          </div>
+        </div>
+        
+        <div class="col-md-4">
+          <div class="career-card">
+            <div class="career-icon">
+              <i class="bi bi-building"></i>
+            </div>
+            <h4>Construction</h4>
+            <p>Site Supervisor, Quantity Surveyor, Building Inspector, Construction Manager</p>
+          </div>
+        </div>
+        
+        <div class="col-md-4">
+          <div class="career-card">
+            <div class="career-icon">
+              <i class="bi bi-tools"></i>
+            </div>
+            <h4>Self-Employment</h4>
+            <p>Start your own business in electrical work, plumbing, painting, or construction services</p>
+          </div>
+        </div>
+        
+        <div class="col-md-4">
+          <div class="career-card">
+            <div class="career-icon">
+              <i class="bi bi-briefcase"></i>
+            </div>
+            <h4>Government Sector</h4>
+            <p>WAPDA, Railways, PWD, Municipal Corporations, and other government departments</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Admission CTA -->
+  <section class="admission-cta py-5 bg-primary text-white">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-8">
+          <h2 class="fw-bold mb-3">Ready to Start Your Technical Career?</h2>
+          <p class="lead mb-0">Choose your program and apply for admission 2025. Limited seats available!</p>
+        </div>
+        <div class="col-lg-4 text-lg-end">
+          <a href="admission.html" class="btn btn-warning btn-lg px-5">Apply Now</a>
+          <a href="contact.html" class="btn btn-outline-light btn-lg ms-2">Contact Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-white pt-5 pb-3">
+    <div class="container">
+      <div class="row gy-4">
+        <!-- College Info -->
+        <div class="col-md-6 col-lg-3">
+          <h4 class="fw-bold text-warning mb-3">GCT Bhakkar</h4>
+          <p>Shaping bright minds for a brighter tomorrow.</p>
+          <p><i class="bi bi-telephone me-2"></i><span class="text-light">0458-11122233</span></p>
+          <p><i class="bi bi-envelope me-2"></i><a href="mailto:gctbhakkar11@gmail.com" class="text-light text-decoration-none">gctbhakkar11@gmail.com</a></p>
+          <p><i class="bi bi-geo-alt me-2"></i>Near DHQ Hospital, Bhakkar</p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="col-md-6 col-lg-3">
+          <h4 class="fw-bold text-warning mb-3">Programs</h4>
+          <nav class="nav flex-column">
+            <a href="#cit" class="nav-link text-white-50 ps-0 pb-1">Computer Information Technology</a>
+            <a href="#mt" class="nav-link text-white-50 ps-0 pb-1">Mechanical Technology</a>
+            <a href="#et" class="nav-link text-white-50 ps-0 pb-1">Electrical Technology</a>
+            <a href="#ct" class="nav-link text-white-50 ps-0 pb-1">Civil Technology</a>
+            <a href="#short-courses" class="nav-link text-white-50 ps-0 pb-1">Short Courses</a>
+          </nav>
+        </div>
+
+        <!-- Other Links -->
+        <div class="col-md-6 col-lg-3">
+          <h4 class="fw-bold text-warning mb-3">Quick Links</h4>
+          <nav class="nav flex-column">
+            <a href="index.html" class="nav-link text-white-50 ps-0 pb-1">Home</a>
+            <a href="about.html" class="nav-link text-white-50 ps-0 pb-1">About</a>
+            <a href="facilities.html" class="nav-link text-white-50 ps-0 pb-1">Facilities</a>
+            <a href="admission.html" class="nav-link text-white-50 ps-0 pb-1">Admission</a>
+            <a href="contact.html" class="nav-link text-white-50 ps-0 pb-1">Contact</a>
+          </nav>
+        </div>
+
+        <!-- Contact -->
+        <div class="col-md-6 col-lg-3">
+          <h4 class="fw-bold text-warning mb-3">Contact Info</h4>
+          <p><i class="bi bi-clock me-2"></i>Mon–Sat: 08:00 AM – 03:00 PM</p>
+          <p class="text-white-50">
+            Visit us during office hours for admissions inquiries and assistance. We're here to help.
+          </p>
+          <a href="contact.html" class="btn btn-outline-light btn-sm fw-bold mt-2">Get Directions</a>
+        </div>
+      </div>
+
+      <hr class="border-light my-4">
+
+      <!-- Footer Bottom -->
+      <div class="text-center">
+        <p class="mb-0 fs-6 text-white-50">
+          © 2025 All Rights Reserved — <span class="text-warning fw-semibold">Government College of Technology Bhakkar</span>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <!-- Custom JS -->
+  <script>
+    // Search toggle animation
+    const searchToggle = document.getElementById("searchToggle");
+    const searchInput = document.querySelector(".search-input");
+
+    searchToggle.addEventListener("click", () => {
+      searchInput.classList.toggle("active");
+      const input = searchInput.querySelector("input");
+      if (searchInput.classList.contains("active")) {
+        setTimeout(() => input.focus(), 300);
+      }
+    });
+
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        
+        const targetId = this.getAttribute('href');
+        if (targetId === '#') return;
+        
+        const targetElement = document.querySelector(targetId);
+        if (targetElement) {
+          window.scrollTo({
+            top: targetElement.offsetTop - 80,
+            behavior: 'smooth'
+          });
+        }
+      });
+    });
+
+    // Add scroll animation to elements
+    const observerOptions = {
+      threshold: 0.1,
+      rootMargin: '0px 0px -50px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('animate__animated', 'animate__fadeInUp');
+        }
+      });
+    }, observerOptions);
+
+    // Observe all cards
+    document.querySelectorAll('.program-detail-card, .short-course-card, .career-card, .program-overview-card').forEach(card => {
+      observer.observe(card);
+    });
+  </script>
+</body>
+</html>

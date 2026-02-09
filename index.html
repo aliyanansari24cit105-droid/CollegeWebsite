@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GCT Bhakkar - Premier Technical Education</title>
+  <link rel="stylesheet" href="CSS/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="CSS/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="navbar navbar-expand-lg navbar-dark shadow-sm fixed-top">
+    <div class="container-fluid px-4">
+      <!-- Logo + Title -->
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="images/logo.png" alt="Logo" class="rounded-circle me-2" style="width:65px; height:65px;">
+        <div>
+          <h3 class="fw-bold mb-0">GCT Bhakkar</h3>
+          <small class="text-white-50 d-none d-md-block">Government College of Technology</small>
+        </div>
+      </a>
+      
+      <!-- Navbar Toggler -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      
+      <!-- Navbar Links -->
+      <div class="collapse navbar-collapse justify-content-center" id="mainNavbar">
+        <ul class="navbar-nav mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link px-3 active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link px-3" href="about.html">About</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link px-3 dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+              Programs
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="courses.html#diploma">Diploma Programs</a></li>
+              <li><a class="dropdown-item" href="courses.html#short-courses">Short Courses</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="admission.html">Admission Process</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link px-3" href="facilities.html">Facilities</a></li>
+          <li class="nav-item"><a class="nav-link px-3" href="events.html">Events</a></li>
+          <li class="nav-item"><a class="nav-link px-3" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      
+      <!-- Call to Action + Search -->
+      <div class="d-flex align-items-center">
+        <a href="admission.html" class="btn btn-warning fw-bold me-3 d-none d-md-inline">
+          Apply Now <i class="bi bi-arrow-right ms-1"></i>
+        </a>
+        
+        <!-- Search -->
+        <div class="search-box position-relative">
+          <button id="searchToggle" class="btn text-white fs-4">
+            <i class="bi bi-search"></i>
+          </button>
+          <div class="search-input position-absolute end-0">
+            <input type="text" class="form-control" placeholder="Search courses, events...">
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section position-relative">
+    <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="4000">
+      <div class="carousel-inner">
+        <!-- Slide 1 -->
+        <div class="carousel-item active">
+          <img src="images/clggg.jpg" class="d-block w-100 hero-img" alt="GCT Bhakkar Campus">
+          <div class="hero-overlay"></div>
+          <div class="carousel-caption">
+            <h1 class="display-4 fw-bold animate__animated animate__fadeInDown">
+              Shape Your <span class="text-warning">Future</span> with Technical Excellence
+            </h1>
+            <p class="lead animate__animated animate__fadeInUp animate__delay-1s">
+              Premier institution offering industry-relevant technical education
+            </p>
+            <div class="mt-4 animate__animated animate__fadeInUp animate__delay-2s">
+              <a href="admission.html" class="btn btn-warning btn-lg px-4 me-3">Start Application</a>
+              <a href="courses.html" class="btn btn-outline-light btn-lg px-4">Explore Programs</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="carousel-item">
+          <img src="images/collegepic.jpg" class="d-block w-100 hero-img" alt="College Infrastructure">
+          <div class="hero-overlay"></div>
+          <div class="carousel-caption">
+            <h1 class="display-4 fw-bold">State-of-the-Art <span class="text-warning">Facilities</span></h1>
+            <p class="lead">Modern labs, workshops, and learning environments</p>
+            <div class="mt-4">
+              <a href="facilities.html" class="btn btn-warning btn-lg px-4">View Facilities</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="carousel-item">
+          <img src="images/collegepic2.jpg" class="d-block w-100 hero-img" alt="Student Activities">
+          <div class="hero-overlay"></div>
+          <div class="carousel-caption">
+            <h1 class="display-4 fw-bold"><span class="text-warning">Skill</span> Development Programs</h1>
+            <p class="lead">6-month certified courses for immediate employability</p>
+            <div class="mt-4">
+              <a href="courses.html#short-courses" class="btn btn-warning btn-lg px-4">Explore Short Courses</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 4 -->
+        <div class="carousel-item">
+          <img src="images/clg.jpg" class="d-block w-100 hero-img" alt="CIT Department">
+          <div class="hero-overlay"></div>
+          <div class="carousel-caption">
+            <h1 class="display-4 fw-bold">Industry-Ready <span class="text-warning">Graduates</span></h1>
+            <p class="lead">90% placement rate in top technical companies</p>
+            <div class="mt-4">
+              <a href="#placements" class="btn btn-warning btn-lg px-4">Placement Records</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Carousel Controls -->
+      <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </section>
+
+  <!-- Quick Stats Bar -->
+  <div class="quick-stats-bar bg-primary text-white py-3">
+    <div class="container">
+      <div class="row text-center">
+        <div class="col-md-3 col-6 mb-2 mb-md-0">
+          <div class="stat-item">
+            <i class="bi bi-people-fill fs-4"></i>
+            <span class="fw-bold fs-5 ms-2">2,350+</span>
+            <div class="stat-label">Students</div>
+          </div>
+        </div>
+        <div class="col-md-3 col-6 mb-2 mb-md-0">
+          <div class="stat-item">
+            <i class="bi bi-award-fill fs-4"></i>
+            <span class="fw-bold fs-5 ms-2">48+</span>
+            <div class="stat-label">Awards</div>
+          </div>
+        </div>
+        <div class="col-md-3 col-6">
+          <div class="stat-item">
+            <i class="bi bi-building-fill fs-4"></i>
+            <span class="fw-bold fs-5 ms-2">12+</span>
+            <div class="stat-label">Labs</div>
+          </div>
+        </div>
+        <div class="col-md-3 col-6">
+          <div class="stat-item">
+            <i class="bi bi-briefcase-fill fs-4"></i>
+            <span class="fw-bold fs-5 ms-2">90%</span>
+            <div class="stat-label">Placement</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Why Choose GCT Section -->
+  <section class="why-choose py-5">
+    <div class="container">
+      <div class="section-header text-center mb-5">
+        <h2 class="section-title">Why Choose <span class="text-warning">GCT Bhakkar</span></h2>
+        <p class="section-subtitle">Excellence in technical education since 2005</p>
+      </div>
+      
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="bi bi-award"></i>
+            </div>
+            <h4 class="feature-title">Quality Education</h4>
+            <p class="feature-text">TEVTA certified programs with industry-relevant curriculum</p>
+          </div>
+        </div>
+        
+        <div class="col-md-6 col-lg-3">
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="bi bi-building"></i>
+            </div>
+            <h4 class="feature-title">Modern Facilities</h4>
+            <p class="feature-text">State-of-the-art labs, workshops, and learning spaces</p>
+          </div>
+        </div>
+        
+        <div class="col-md-6 col-lg-3">
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="bi bi-person-badge"></i>
+            </div>
+            <h4 class="feature-title">Expert Faculty</h4>
+            <p class="feature-text">Experienced teachers with industry background</p>
+          </div>
+        </div>
+        
+        <div class="col-md-6 col-lg-3">
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="bi bi-briefcase"></i>
+            </div>
+            <h4 class="feature-title">Placement Support</h4>
+            <p class="feature-text">90% placement rate with top companies</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Diploma Programs Preview -->
+  <section class="programs-preview py-5 bg-light">
+    <div class="container">
+      <div class="section-header text-center mb-5">
+        <h2 class="section-title">Diploma <span class="text-warning">Programs</span></h2>
+        <p class="section-subtitle">Three-year programs recognized by TEVTA Punjab</p>
+      </div>
+      
+      <div class="row g-4">
+        <!-- CIT -->
+        <div class="col-md-4 col-lg-4">
+          <div class="program-card">
+            <div class="program-img" style="background-image: url('images/IT.jpg');"></div>
+            <div class="program-content">
+              <h4 class="program-title">Computer Information Technology</h4>
+              <p class="program-text">Learn programming, web development, networking, and database management.</p>
+              <div class="program-meta">
+                <span><i class="bi bi-clock text-warning me-1"></i> 3 Years</span>
+                <span><i class="bi bi-person text-warning me-1"></i> 60 Seats</span>
+              </div>
+              <a href="courses.html#cit" class="btn btn-primary btn-sm mt-3">Learn More</a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- MT -->
+        <div class="col-md-4 col-lg-4">
+          <div class="program-card">
+            <div class="program-img" style="background-image: url('images/MT3.jpg');"></div>
+            <div class="program-content">
+              <h4 class="program-title">Mechanical Technology</h4>
+              <p class="program-text">Explore machine design, manufacturing processes, and maintenance systems.</p>
+              <div class="program-meta">
+                <span><i class="bi bi-clock text-warning me-1"></i> 3 Years</span>
+                <span><i class="bi bi-person text-warning me-1"></i> 60 Seats</span>
+              </div>
+              <a href="courses.html#mt" class="btn btn-primary btn-sm mt-3">Learn More</a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- ET -->
+        <div class="col-md-4 col-lg-4">
+          <div class="program-card">
+            <div class="program-img" style="background-image: url('images/ET.jpg');"></div>
+            <div class="program-content">
+              <h4 class="program-title">Electrical Technology</h4>
+              <p class="program-text">Study electrical circuits, power systems, and electrical installations.</p>
+              <div class="program-meta">
+                <span><i class="bi bi-clock text-warning me-1"></i> 3 Years</span>
+                <span><i class="bi bi-person text-warning me-1"></i> 60 Seats</span>
+              </div>
+              <a href="courses.html#et" class="btn btn-primary btn-sm mt-3">Learn More</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="text-center mt-5">
+        <a href="courses.html" class="btn btn-primary btn-lg">View All Programs</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Short Courses Preview -->
+  <section class="short-courses py-5">
+    <div class="container">
+      <div class="section-header text-center mb-5">
+        <h2 class="section-title">Short <span class="text-warning">Courses</span></h2>
+        <p class="section-subtitle">6-month skill development programs for immediate employment</p>
+      </div>
+      
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <div class="course-card">
+            <div class="course-img" style="background-image: url('images/Electrician.jpg');"></div>
+            <div class="course-content">
+              <h5 class="course-title">Domestic Electrician</h5>
+              <p class="course-text">Complete electrical installation and maintenance training for homes.</p>
+              <div class="course-meta">
+                <span class="badge bg-warning">6 Months</span>
+                <span class="badge bg-primary">Certified</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-md-6 col-lg-3">
+          <div class="course-card">
+            <div class="course-img" style="background-image: url('images/Painter.jpg');"></div>
+            <div class="course-content">
+              <h5 class="course-title">Building Painter</h5>
+              <p class="course-text">Professional painting and finishing techniques for modern construction.</p>
+              <div class="course-meta">
+                <span class="badge bg-warning">6 Months</span>
+                <span class="badge bg-primary">Certified</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-md-6 col-lg-3">
+          <div class="course-card">
+            <div class="course-img" style="background-image: url('images/Plumber.jpg');"></div>
+            <div class="course-content">
+              <h5 class="course-title">Plumbing Technician</h5>
+              <p class="course-text">Sanitary and water line installation, repair, and maintenance.</p>
+              <div class="course-meta">
+                <span class="badge bg-warning">6 Months</span>
+                <span class="badge bg-primary">Certified</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-md-6 col-lg-3">
+          <div class="course-card">
+            <div class="course-img" style="background-image: url('images/construction.jpg');"></div>
+            <div class="course-content">
+              <h5 class="course-title">Construction Assistant</h5>
+              <p class="course-text">Shuttering, scaffolding, and basic construction skills training.</p>
+              <div class="course-meta">
+                <span class="badge bg-warning">6 Months</span>
+                <span class="badge bg-primary">Certified</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="text-center mt-5">
+        <a href="courses.html#short-courses" class="btn btn-outline-primary btn-lg">View All Short Courses</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Principal's Message -->
+  <section class="principal-message py-5 bg-light">
+    <div class="container">
+      <div class="message-card">
+        <div class="row align-items-center">
+          <div class="col-md-4 text-center mb-4 mb-md-0">
+            <div class="principal-photo">
+              <img src="images/priciple.PNG" alt="Principal" class="img-fluid rounded-circle">
+              <div class="photo-frame"></div>
+            </div>
+          </div>
+          <div class="col-md-8">
+            <div class="message-content">
+              <h2 class="message-title">Principal's <span class="text-warning">Message</span></h2>
+              <blockquote class="message-text">
+                "Students, parents, and teachers are the three fundamental pillars of an institute.  
+                Therefore, my message addresses all these indispensable components.  
+                Students are the foundation of our institution — their foremost duty is to focus on their studies and become valuable contributors to the progress of our nation.  
+                Let us move together toward a new and brighter era of learning and innovation."
+              </blockquote>
+              <div class="principal-signature">
+                <h5 class="mb-0">Sir. Javeed Ali Bhidwal</h5>
+                <p class="text-muted mb-0">Principal, Government College of Technology Bhakkar</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials py-5">
+    <div class="container">
+      <div class="section-header text-center mb-5">
+        <h2 class="section-title">Student <span class="text-warning">Testimonials</span></h2>
+        <p class="section-subtitle">Hear from our students and alumni</p>
+      </div>
+      
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="testimonial-card">
+            <div class="testimonial-header">
+              <img src="images/Aliyan1.jpg" alt="Student" class="testimonial-img">
+              <div>
+                <h5 class="mb-0">M.Aliyan</h5>
+                <small class="text-muted">CIT Graduate, 2023</small>
+              </div>
+            </div>
+            <div class="testimonial-body">
+              <div class="stars">
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+              </div>
+              <p>"The practical training at GCT Bhakkar prepared me perfectly for my job at a software company. The faculty is extremely supportive."</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-lg-4">
+          <div class="testimonial-card">
+            <div class="testimonial-header">
+              <img src="images/electStu.png" alt="Student" class="testimonial-img">
+              <div>
+                <h5 class="mb-0">M.Ali</h5>
+                <small class="text-muted">ET Student</small>
+              </div>
+            </div>
+            <div class="testimonial-body">
+              <div class="stars">
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-half"></i>
+              </div>
+              <p>"The lab facilities are excellent, and the teachers are always available to help. I feel confident about my future career prospects."</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-lg-4">
+          <div class="testimonial-card">
+            <div class="testimonial-header">
+              <div class="testimonial-img-placeholder">
+                <i class="bi bi-code-slash fs-3"></i>
+              </div>
+              <div>
+                <h5 class="mb-0">Website Team</h5>
+                <small class="text-muted">Development Team</small>
+              </div>
+            </div>
+            <div class="testimonial-body">
+              <div class="stars">
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+              </div>
+              <p>"Developing GCT Bhakkar's website was a rewarding experience. We aimed to create a platform that reflects the college's commitment to technical excellence."</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section py-5 bg-primary text-white">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-8">
+          <h2 class="fw-bold mb-3">Ready to Start Your Technical Career?</h2>
+          <p class="lead mb-0">Join GCT Bhakkar and gain the skills needed for today's job market. Admissions are now open for 2025.</p>
+        </div>
+        <div class="col-lg-4 text-lg-end">
+          <a href="admission.html" class="btn btn-warning btn-lg px-5">Apply Now</a>
+          <a href="contact.html" class="btn btn-outline-light btn-lg ms-2">Contact Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-white pt-5 pb-3">
+    <div class="container">
+      <div class="row gy-4">
+        <!-- College Info -->
+        <div class="col-md-6 col-lg-3">
+          <h4 class="fw-bold text-warning mb-3">GCT Bhakkar</h4>
+          <p>Shaping bright minds for a brighter tomorrow.</p>
+          <p><i class="bi bi-telephone me-2"></i><span class="text-light">0458-11122233</span></p>
+          <p><i class="bi bi-envelope me-2"></i><a href="mailto:gctbhakkar11@gmail.com" class="text-light text-decoration-none">gctbhakkar11@gmail.com</a></p>
+          <p><i class="bi bi-geo-alt me-2"></i>Near DHQ Hospital, Bhakkar</p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="col-md-6 col-lg-3">
+          <h4 class="fw-bold text-warning mb-3">Quick Links</h4>
+          <nav class="nav flex-column">
+            <a href="index.html" class="nav-link text-white-50 ps-0 pb-1">Home</a>
+            <a href="about.html" class="nav-link text-white-50 ps-0 pb-1">About</a>
+            <a href="courses.html" class="nav-link text-white-50 ps-0 pb-1">Programs</a>
+            <a href="facilities.html" class="nav-link text-white-50 ps-0 pb-1">Facilities</a>
+            <a href="contact.html" class="nav-link text-white-50 ps-0 pb-1">Contact</a>
+          </nav>
+        </div>
+
+        <!-- Programs -->
+        <div class="col-md-6 col-lg-3">
+          <h4 class="fw-bold text-warning mb-3">Programs</h4>
+          <nav class="nav flex-column">
+            <a href="courses.html#cit" class="nav-link text-white-50 ps-0 pb-1">Computer Information Technology</a>
+            <a href="courses.html#mt" class="nav-link text-white-50 ps-0 pb-1">Mechanical Technology</a>
+            <a href="courses.html#et" class="nav-link text-white-50 ps-0 pb-1">Electrical Technology</a>
+            <a href="courses.html#short-courses" class="nav-link text-white-50 ps-0 pb-1">Short Courses</a>
+          </nav>
+        </div>
+
+        <!-- Contact -->
+        <div class="col-md-6 col-lg-3">
+          <h4 class="fw-bold text-warning mb-3">Contact Info</h4>
+          <p><i class="bi bi-clock me-2"></i>Mon–Sat: 08:00 AM – 03:00 PM</p>
+          <p class="text-white-50">
+            Visit us during office hours for admissions inquiries and assistance. We're here to help.
+          </p>
+          <a href="contact.html" class="btn btn-outline-light btn-sm fw-bold mt-2">Get Directions</a>
+        </div>
+      </div>
+
+      <hr class="border-light my-4">
+
+      <!-- Footer Bottom -->
+      <div class="text-center">
+        <p class="mb-0 fs-6 text-white-50">
+          © 2025 All Rights Reserved — <span class="text-warning fw-semibold">Government College of Technology Bhakkar</span>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <!-- Custom JS -->
+  <script>
+    // Search toggle animation
+    const searchToggle = document.getElementById("searchToggle");
+    const searchInput = document.querySelector(".search-input");
+
+    searchToggle.addEventListener("click", () => {
+      searchInput.classList.toggle("active");
+      const input = searchInput.querySelector("input");
+      if (searchInput.classList.contains("active")) {
+        setTimeout(() => input.focus(), 300);
+      }
+    });
+
+    // Add scroll animation to elements
+    const observerOptions = {
+      threshold: 0.1,
+      rootMargin: '0px 0px -50px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('animate__animated', 'animate__fadeInUp');
+        }
+      });
+    }, observerOptions);
+
+    // Observe all feature cards, program cards, and testimonial cards
+    document.querySelectorAll('.feature-card, .program-card, .testimonial-card, .course-card').forEach(card => {
+      observer.observe(card);
+    });
+  </script>
+</body>
+</html>
